@@ -1791,21 +1791,300 @@ window.PROJECTS = [
       "en": "Enterprise SaaS"
     },
     "color": "#0077c8",
-    "cover": "",
+    "cover": "img/mesh_cover.jpg",
+    "stat": {
+      "number": "3",
+      "label": {
+        "zh": "步完成情境或排程設定",
+        "en": "steps to set up a scenario or schedule"
+      }
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "專案類型",
+          "en": "Project type"
+        },
+        "value": {
+          "zh": "企業 SaaS",
+          "en": "Enterprise SaaS"
+        }
+      },
+      {
+        "label": {
+          "zh": "期間",
+          "en": "Timeline"
+        },
+        "value": {
+          "zh": "2026 年至今",
+          "en": "2026 onward"
+        }
+      },
+      {
+        "label": {
+          "zh": "產品",
+          "en": "Product"
+        },
+        "value": {
+          "zh": "辦公室設備管理後台",
+          "en": "Office device console"
+        }
+      },
+      {
+        "label": {
+          "zh": "我的角色",
+          "en": "My role"
+        },
+        "value": {
+          "zh": "產品設計師",
+          "en": "Product designer"
+        }
+      }
+    ],
     "sections": [
       {
         "title": {
-          "zh": "專案概述",
-          "en": "Overview"
+          "zh": "摘要",
+          "en": "Summary"
         },
         "text": [
           {
-            "zh": "管理辦公室設備的管理後台。",
-            "en": "An admin console for managing office devices."
+            "zh": "把辦公室裡的空調、照明、窗簾、電控玻璃、門鎖與攝影機，整合到同一個管理後台。",
+            "en": "One admin console for the air conditioning, lights, curtains, smart glass, door locks and cameras in an office."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "背景與角色",
+          "en": "Context and role"
+        },
+        "text": [
+          {
+            "zh": "Mesh 讓管理者依樓宇、樓層與空間管理裝置。範圍包含儀表板、空間與裝置、遠端控制、情境、時間排程、設定檔、審計日誌與角色權限。",
+            "en": "Mesh lets administrators manage devices by building, floor and room. It covers the dashboard, spaces and devices, remote control, scenarios, schedules, profiles, audit logs and role permissions."
           },
           {
-            "zh": "完整案例整理中。",
-            "en": "The full case study is coming soon."
+            "zh": "我負責後台的流程、介面與規格定義。",
+            "en": "I design the console’s flows, interface and specifications."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "問題",
+          "en": "Design challenge"
+        },
+        "list": [
+          {
+            "zh": "裝置種類多，每種可控制的項目與狀態都不同。",
+            "en": "Many device types, each with its own controls and states."
+          },
+          {
+            "zh": "裝置分散在多棟樓宇與樓層，管理者需要快速找到異常。",
+            "en": "Devices are spread across buildings and floors, and administrators need to spot problems fast."
+          },
+          {
+            "zh": "重複的開關與調整需要能自動化。",
+            "en": "Repeated switching and adjusting needs to be automated."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "限制",
+          "en": "Constraints"
+        },
+        "list": [
+          {
+            "zh": "告警以超過時間閾值的離線為準，使用者調整閾值，不逐一對裝置設定。",
+            "en": "Alerts fire when something stays offline past a time threshold. Users adjust the threshold, not settings per device."
+          },
+          {
+            "zh": "本階段欄寬與欄位順序固定，部分空間功能列為「此階段不做」。",
+            "en": "Column width and order are fixed in this phase, and some space features are explicitly deferred."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "過程與取捨",
+          "en": "Process and trade-offs"
+        },
+        "groups": [
+          {
+            "title": {
+              "zh": "元件重整",
+              "en": "Rebuilding the control cards"
+            },
+            "text": [
+              {
+                "zh": "逐一盤點各類裝置的舊版控制卡片，統一版型、顏色與狀態，讓新的裝置類型可以沿用。",
+                "en": "Audited the old control card for every device type, then unified layout, color and states so new types can reuse them."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/mesh_cards.jpg",
+                "caption": {
+                  "zh": "控制卡片新舊對照：左為舊版，右為新版",
+                  "en": "Control cards, old on the left and new on the right"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "規格定義",
+              "en": "Writing the rules"
+            },
+            "list": [
+              {
+                "zh": "管理名稱留空時自動帶入顯示名稱，之後修改顯示名稱不再連動。",
+                "en": "An empty management name copies the display name once; later edits do not sync."
+              },
+              {
+                "zh": "名稱欄位離開輸入框時檢查是否與其他裝置重複。",
+                "en": "Names are checked for duplicates when the field loses focus."
+              },
+              {
+                "zh": "欄位顯示設定會記住，同一瀏覽器再次進入時保留。",
+                "en": "Column visibility is remembered in the same browser."
+              },
+              {
+                "zh": "新增的排程預設停用，停用時仍可立即執行。",
+                "en": "New schedules start inactive and can still be run on demand."
+              },
+              {
+                "zh": "入住與退房只顯示對應的情境，並與情境的空間綁定連動。",
+                "en": "Check-in and check-out list only matching scenarios, tied to the rooms each scenario is bound to."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "解法",
+          "en": "Solution"
+        },
+        "groups": [
+          {
+            "title": {
+              "zh": "先看到需要處理的事",
+              "en": "What needs attention comes first"
+            },
+            "text": [
+              {
+                "zh": "儀表板只放上線比例、逾時離線的閘道與裝置，以及最近 5 筆失敗紀錄。",
+                "en": "The dashboard shows the online ratio, gateways and devices offline too long, and the five latest failed actions."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/mesh_dash.jpg",
+                "caption": {
+                  "zh": "儀表板",
+                  "en": "Dashboard"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "空間與裝置",
+              "en": "Spaces and devices"
+            },
+            "images": [
+              {
+                "src": "img/mesh_spaces.jpg",
+                "caption": {
+                  "zh": "空間列表：以樓宇分層，直接顯示使用狀態",
+                  "en": "Rooms grouped by building, with occupancy status"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "遠端控制",
+              "en": "Remote control"
+            },
+            "images": [
+              {
+                "src": "img/mesh_remote.jpg",
+                "caption": {
+                  "zh": "單一空間的控制畫面，同類裝置以群組呈現",
+                  "en": "Controls for one room, with similar devices grouped"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "情境與排程",
+              "en": "Scenarios and schedules"
+            },
+            "text": [
+              {
+                "zh": "情境分三步：命名、觸發條件、動作。排程分三步：基本設定、選擇裝置、動作設定，系統依設定檔自動分組。",
+                "en": "A scenario takes three steps: name, trigger, actions. A schedule takes three: basics, devices, actions, with devices grouped by profile automatically."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/mesh_scenario.jpg",
+                "caption": {
+                  "zh": "新增情境",
+                  "en": "Creating a scenario"
+                }
+              },
+              {
+                "src": "img/mesh_calendar.jpg",
+                "caption": {
+                  "zh": "排程日曆",
+                  "en": "Schedule calendar"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "角色權限",
+              "en": "Roles and permissions"
+            },
+            "text": [
+              {
+                "zh": "分兩步設定：功能權限與空間權限。",
+                "en": "Set in two steps: function access, then space access."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "成果",
+          "en": "Results"
+        },
+        "draft": true,
+        "text": [
+          {
+            "zh": "上線後的使用數據與回饋。",
+            "en": "Usage data and feedback after launch."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "回顧",
+          "en": "Reflection"
+        },
+        "draft": true,
+        "text": [
+          {
+            "zh": "如果重做，會改什麼？學到什麼？",
+            "en": "What would you change next time? What did you learn?"
           }
         ]
       }

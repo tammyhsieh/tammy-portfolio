@@ -1708,16 +1708,200 @@
   "Enterprise SaaS"
  ],
  [
-  "專案概述",
-  "Overview"
+  "步完成情境或排程設定",
+  "steps to set up a scenario or schedule"
  ],
  [
-  "管理辦公室設備的管理後台。",
-  "An admin console for managing office devices."
+  "專案類型",
+  "Project type"
  ],
  [
-  "完整案例整理中。",
-  "The full case study is coming soon."
+  "企業 SaaS",
+  "Enterprise SaaS"
+ ],
+ [
+  "期間",
+  "Timeline"
+ ],
+ [
+  "2026 年至今",
+  "2026 onward"
+ ],
+ [
+  "產品",
+  "Product"
+ ],
+ [
+  "辦公室設備管理後台",
+  "Office device console"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師",
+  "Product designer"
+ ],
+ [
+  "摘要",
+  "Summary"
+ ],
+ [
+  "把辦公室裡的空調、照明、窗簾、電控玻璃、門鎖與攝影機，整合到同一個管理後台。",
+  "One admin console for the air conditioning, lights, curtains, smart glass, door locks and cameras in an office."
+ ],
+ [
+  "背景與角色",
+  "Context and role"
+ ],
+ [
+  "Mesh 讓管理者依樓宇、樓層與空間管理裝置。範圍包含儀表板、空間與裝置、遠端控制、情境、時間排程、設定檔、審計日誌與角色權限。",
+  "Mesh lets administrators manage devices by building, floor and room. It covers the dashboard, spaces and devices, remote control, scenarios, schedules, profiles, audit logs and role permissions."
+ ],
+ [
+  "我負責後台的流程、介面與規格定義。",
+  "I design the console’s flows, interface and specifications."
+ ],
+ [
+  "問題",
+  "Design challenge"
+ ],
+ [
+  "裝置種類多，每種可控制的項目與狀態都不同。",
+  "Many device types, each with its own controls and states."
+ ],
+ [
+  "裝置分散在多棟樓宇與樓層，管理者需要快速找到異常。",
+  "Devices are spread across buildings and floors, and administrators need to spot problems fast."
+ ],
+ [
+  "重複的開關與調整需要能自動化。",
+  "Repeated switching and adjusting needs to be automated."
+ ],
+ [
+  "限制",
+  "Constraints"
+ ],
+ [
+  "告警以超過時間閾值的離線為準，使用者調整閾值，不逐一對裝置設定。",
+  "Alerts fire when something stays offline past a time threshold. Users adjust the threshold, not settings per device."
+ ],
+ [
+  "本階段欄寬與欄位順序固定，部分空間功能列為「此階段不做」。",
+  "Column width and order are fixed in this phase, and some space features are explicitly deferred."
+ ],
+ [
+  "過程與取捨",
+  "Process and trade-offs"
+ ],
+ [
+  "元件重整",
+  "Rebuilding the control cards"
+ ],
+ [
+  "逐一盤點各類裝置的舊版控制卡片，統一版型、顏色與狀態，讓新的裝置類型可以沿用。",
+  "Audited the old control card for every device type, then unified layout, color and states so new types can reuse them."
+ ],
+ [
+  "控制卡片新舊對照：左為舊版，右為新版",
+  "Control cards, old on the left and new on the right"
+ ],
+ [
+  "規格定義",
+  "Writing the rules"
+ ],
+ [
+  "管理名稱留空時自動帶入顯示名稱，之後修改顯示名稱不再連動。",
+  "An empty management name copies the display name once; later edits do not sync."
+ ],
+ [
+  "名稱欄位離開輸入框時檢查是否與其他裝置重複。",
+  "Names are checked for duplicates when the field loses focus."
+ ],
+ [
+  "欄位顯示設定會記住，同一瀏覽器再次進入時保留。",
+  "Column visibility is remembered in the same browser."
+ ],
+ [
+  "新增的排程預設停用，停用時仍可立即執行。",
+  "New schedules start inactive and can still be run on demand."
+ ],
+ [
+  "入住與退房只顯示對應的情境，並與情境的空間綁定連動。",
+  "Check-in and check-out list only matching scenarios, tied to the rooms each scenario is bound to."
+ ],
+ [
+  "解法",
+  "Solution"
+ ],
+ [
+  "先看到需要處理的事",
+  "What needs attention comes first"
+ ],
+ [
+  "儀表板只放上線比例、逾時離線的閘道與裝置，以及最近 5 筆失敗紀錄。",
+  "The dashboard shows the online ratio, gateways and devices offline too long, and the five latest failed actions."
+ ],
+ [
+  "儀表板",
+  "Dashboard"
+ ],
+ [
+  "空間與裝置",
+  "Spaces and devices"
+ ],
+ [
+  "空間列表：以樓宇分層，直接顯示使用狀態",
+  "Rooms grouped by building, with occupancy status"
+ ],
+ [
+  "遠端控制",
+  "Remote control"
+ ],
+ [
+  "單一空間的控制畫面，同類裝置以群組呈現",
+  "Controls for one room, with similar devices grouped"
+ ],
+ [
+  "情境與排程",
+  "Scenarios and schedules"
+ ],
+ [
+  "情境分三步：命名、觸發條件、動作。排程分三步：基本設定、選擇裝置、動作設定，系統依設定檔自動分組。",
+  "A scenario takes three steps: name, trigger, actions. A schedule takes three: basics, devices, actions, with devices grouped by profile automatically."
+ ],
+ [
+  "新增情境",
+  "Creating a scenario"
+ ],
+ [
+  "排程日曆",
+  "Schedule calendar"
+ ],
+ [
+  "角色權限",
+  "Roles and permissions"
+ ],
+ [
+  "分兩步設定：功能權限與空間權限。",
+  "Set in two steps: function access, then space access."
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "上線後的使用數據與回饋。",
+  "Usage data and feedback after launch."
+ ],
+ [
+  "回顧",
+  "Reflection"
+ ],
+ [
+  "如果重做，會改什麼？學到什麼？",
+  "What would you change next time? What did you learn?"
  ],
  [
   "案例整理中",
