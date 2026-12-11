@@ -1,0 +1,330 @@
+// 作品內容都在這個檔案。改完存檔，重新整理瀏覽器即可。
+// 陣列順序 = 作品總覽順序，「Next project」會自動串接。欄位說明見 README.md。
+window.PROJECTS = [
+  {
+    "id": "xhis",
+    "name": "xHIS",
+    "headline": "An AI-driven hospital information system",
+    "tag": "Healthcare SaaS",
+    "color": "#3b46f1",
+    "cover": "img/cover_xhis.jpg",
+    "stat": {
+      "number": "18 of 54",
+      "label": "functions I own"
+    },
+    "meta": {
+      "Project type": "SaaS platform",
+      "Time": "2022 onward",
+      "Status": "Used by 1 hospital",
+      "My role": "Product designer, 8 major functions"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "An AI-driven healthcare platform. I helped take the outpatient system from design into daily use by medical staff.",
+          "I own 18 of 54 functions, including platform-wide improvements such as personal preferences and two of the most complex modules, Prescription and Chemotherapy.",
+          "Every decision balances four goals: simpler operation, higher efficiency, patient safety and health insurance review."
+        ]
+      },
+      {
+        "title": "Challenge: too many pop-ups",
+        "list": [
+          "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction.",
+          "Created “inline error” and “widget inline”, 5 reminder types that show whether attention is needed."
+        ]
+      },
+      {
+        "title": "Challenge: low contrast",
+        "list": [
+          "Users said contrast was too low and their eyes felt sore.",
+          "Added a high contrast mode, checked color tokens with APCA, and used CSS filters to adjust overall contrast for different hardware and users."
+        ]
+      },
+      {
+        "title": "Performance",
+        "stats": [
+          {
+            "number": "30%",
+            "label": "fewer interruptions"
+          }
+        ]
+      },
+      {
+        "title": "Screens",
+        "images": [
+          {
+            "src": "img/xhis_alert.jpg",
+            "caption": "Reminder types by intrusion level"
+          },
+          {
+            "src": "img/xhis_contrast.jpg",
+            "caption": "Checking base colors and adjusting overall contrast"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icd",
+    "name": "AI ICD",
+    "headline": "AI diagnosis coding inside the doctor’s workflow",
+    "tag": "Healthcare SaaS",
+    "color": "#0f9d6e",
+    "cover": "img/cover_icd.jpg",
+    "stat": {
+      "number": "7",
+      "label": "hospitals using it"
+    },
+    "meta": {
+      "Project type": "SaaS",
+      "Time": "2020 onward",
+      "Status": "Used by 7 hospitals",
+      "My role": "Product designer"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "ICD is the standard classification for diagnoses. AI ICD reads SOAP notes and suggests codes physicians can select directly.",
+          "Faster, more accurate coding helps prevent billing errors and wasted resources.",
+          "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then took it from information architecture and interaction design to acceptance and feedback."
+        ]
+      },
+      {
+        "title": "Getting doctors to use it",
+        "list": [
+          "The feature sits inside the hospital system and needs an extra click.",
+          "Highlight missing diagnosis codes recommended by AI at the entrance.",
+          "Flash a reminder for suggestions with AI precision above 90%."
+        ]
+      },
+      {
+        "title": "Getting coders to use it",
+        "list": [
+          "Show up front how an added diagnosis affects the claim amount.",
+          "Chart gains and losses in the inpatient system and offer ways to optimize."
+        ]
+      },
+      {
+        "title": "Screens",
+        "images": [
+          {
+            "src": "img/icd_button.gif",
+            "caption": "Entrance button that flags AI suggestions"
+          },
+          {
+            "src": "img/icd_highlight.jpg",
+            "caption": "High precision suggestions highlighted"
+          },
+          {
+            "src": "img/icd_coder1.jpg",
+            "caption": "Coder view showing the effect on claim weight"
+          },
+          {
+            "src": "img/icd_coder2.jpg",
+            "caption": "Inpatient gains and losses with options"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crm",
+    "name": "CRM App",
+    "headline": "A smoother patient journey for Cheng Hsin Hospital",
+    "tag": "Mobile app",
+    "color": "#ff5a36",
+    "cover": "img/crm_grid.jpg",
+    "stat": {
+      "number": "13,000",
+      "label": "monthly active users"
+    },
+    "meta": {
+      "Project type": "Mobile app",
+      "Time": "2021 onward",
+      "Status": "Used by 1 hospital",
+      "My role": "Product designer"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "An app that improves the patient journey: which doctor to see, recording symptoms before the visit, and chronic prescription appointments.",
+          "I designed the first version: registration, AI-recommended registration, and voice and form pre-consultation.",
+          "I built a design system to speed up development and keep the product consistent."
+        ]
+      },
+      {
+        "title": "Challenge: patients don’t know which department to book",
+        "list": [
+          "Found the gap by mapping the existing service.",
+          "Recommend departments and physicians by body part and symptoms.",
+          "Let patients answer by voice before the visit so doctors understand their condition."
+        ]
+      },
+      {
+        "title": "Performance",
+        "stats": [
+          {
+            "number": "13,000",
+            "label": "monthly active users"
+          }
+        ]
+      },
+      {
+        "title": "Screens",
+        "images": [
+          {
+            "src": "img/crm_app1.jpg",
+            "caption": "Registration flow"
+          },
+          {
+            "src": "img/crm_app2.jpg",
+            "caption": "Pre-visit consultation by voice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rules",
+    "name": "Rule Editor",
+    "headline": "Hospital rules, built without code",
+    "tag": "Healthcare SaaS",
+    "color": "#3a3d52",
+    "cover": "img/rules_main.png",
+    "stat": {
+      "number": "16,000+",
+      "label": "rules created"
+    },
+    "meta": {
+      "Project type": "SaaS",
+      "Time": "2022 onward",
+      "Status": "Internal use",
+      "My role": "Product designer"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "Health insurance review and patient safety need hundreds of rules. I designed a tool that lets people without coding skills create them quickly.",
+          "The first no-code method here, built for readability, ease of use and easy management."
+        ]
+      },
+      {
+        "title": "Challenge: cover every condition and result",
+        "list": [
+          "Condition components: if, else if, else.",
+          "Compound conditions built from single conditions with and / or.",
+          "Math functions, including rounding.",
+          "Variables to create or edit identical conditions quickly."
+        ]
+      },
+      {
+        "title": "Performance",
+        "stats": [
+          {
+            "number": "16,000+",
+            "label": "rules created"
+          },
+          {
+            "number": "6.5 min",
+            "label": "to create a new rule"
+          }
+        ]
+      },
+      {
+        "title": "Screens",
+        "images": [
+          {
+            "src": "img/rules_flow.gif",
+            "caption": "Building if, else if and else"
+          },
+          {
+            "src": "img/rules_andor.gif",
+            "caption": "Compound conditions with and / or"
+          },
+          {
+            "src": "img/rules_math.png",
+            "caption": "Math functions"
+          },
+          {
+            "src": "img/rules_vars.png",
+            "caption": "Variables"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manager",
+    "name": "Manager App",
+    "headline": "Managing interactive displays from a phone",
+    "tag": "Mobile app",
+    "color": "#6d3df5",
+    "cover": "img/cover_manager.jpg",
+    "meta": {
+      "Project type": "Mobile app"
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "A mobile app that manages interactive flat panels (IFPs) remotely, controlling content, settings and display functions.",
+          "The interface adapts to different phone sizes and follows a task-oriented design to streamline workflows."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mesh",
+    "name": "Mesh",
+    "headline": "One console for office devices",
+    "tag": "Enterprise SaaS",
+    "color": "#0077c8",
+    "cover": "",
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "An admin console for managing office devices.",
+          "The full case study is coming soon."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aecoplus",
+    "name": "Aecoplus",
+    "headline": "Aecoplus",
+    "tag": "Case study coming soon",
+    "color": "#e0a100",
+    "cover": "",
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "Case study coming soon."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "platform",
+    "name": "Company Platform",
+    "headline": "Managing and updating electronic tags",
+    "tag": "IoT back office",
+    "color": "#333333",
+    "cover": "",
+    "sections": [
+      {
+        "title": "Overview",
+        "text": [
+          "A back office for managing electronic tag devices and pushing content to them.",
+          "The full case study is coming soon."
+        ]
+      }
+    ]
+  }
+];
