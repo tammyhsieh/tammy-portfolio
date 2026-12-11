@@ -1,4 +1,4 @@
-:root{--w:#fff;--k:#000;--g:#6b6b6b;--accent:#3b46f1;--pad:clamp(16px,2.4vw,32px)}
+:root{--w:#fff;--k:#000;--g:#6b6b6b;--accent:#3b46f1;--gap:clamp(16px,2.4vw,32px);--pad:max(clamp(16px,4vw,64px),calc((100vw - 1200px)/2))}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Inter Tight','Noto Sans TC',sans-serif;background:var(--w);color:var(--k);overflow-x:clip}
@@ -35,7 +35,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 @media(max-width:700px){.stage-name{padding-bottom:60px}.ico{left:var(--mx);top:var(--my)}.mark{--base:1.7}.mark span{height:1.26em}}
 .say{padding:9vh var(--pad) 18vh}
 .say h2{max-width:20em}.say span{opacity:.12}
-.ux{padding:6vh var(--pad) 18vh}.ux ul{list-style:none;margin-top:48px}.ux li{display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--pad);border-top:1px solid #000;padding:26px 0}.ux small{display:block;color:var(--g)}.ux li p{}.ux li div:last-child p{color:var(--accent)}@media(max-width:700px){.ux li{grid-template-columns:1fr;gap:12px}}
+.ux{padding:6vh var(--pad) 18vh}.ux ul{list-style:none;margin-top:48px}.ux li{display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--gap);border-top:1px solid #000;padding:26px 0}.ux small{display:block;color:var(--g)}.ux li p{}.ux li div:last-child p{color:var(--accent)}@media(max-width:700px){.ux li{grid-template-columns:1fr;gap:12px}}
 .spec{height:320vh;background:var(--accent);color:#fff}
 .spec .pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:4vh;padding:56px var(--pad) var(--pad)}
 .cols{display:grid;grid-template-columns:1.2fr 1fr;gap:4vw;align-items:center}
@@ -63,7 +63,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 .hero-img,figure img{display:block;width:100%;height:auto;border-radius:14px}figure{margin-bottom:32px}figure img{border:1px solid #e3e3e3}figcaption{color:var(--g);margin-top:8px}
 .about{padding:16vh var(--pad);display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,6vw,96px);align-items:center}
 .about h2{max-width:14em}.about>div>p{max-width:30em;margin-top:20px}
-.story{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--pad);margin-top:24px}
+.story{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);margin-top:24px}
 .story li{border-top:1px solid #000;padding-top:16px}.story small{color:var(--g)}.story h3{margin:6px 0 10px}.story p{}
 .about>.pill{grid-column:1/-1;justify-self:start}
 @media(max-width:1000px){.story{grid-template-columns:1fr 1fr}}@media(max-width:560px){.story{grid-template-columns:1fr}}
@@ -78,7 +78,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 .back{}
 .cover{border-radius:14px;height:min(64vh,520px);display:flex;justify-content:center;align-items:flex-end;gap:2vw;padding:0 3vw;background:var(--c);overflow:hidden}
 .meta{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:24px}.meta dt{color:var(--g)}
-.block{display:grid;grid-template-columns:1fr 2.4fr;gap:var(--pad);border-top:1px solid #000;padding:32px 0 40px;margin-top:16px}
+.block{display:grid;grid-template-columns:1fr 2.4fr;gap:var(--gap);border-top:1px solid #000;padding:32px 0 40px;margin-top:16px}
 .block h3{margin:20px 0 4px}.block h2{}.block p{max-width:34em;margin-bottom:10px}
 .nodes{display:flex;flex-wrap:wrap;gap:34px;list-style:none}.nodes li{position:relative;border:1.5px solid #000;border-radius:12px;padding:18px 22px}
 .nodes li+li::before{content:"";position:absolute;right:100%;top:50%;width:34px;border-top:1.5px solid #000}
@@ -113,5 +113,5 @@ small,figcaption,.foot span,.nav a,.tag,.stat span,.go,.meta dt,thead th,.next s
 .say,.ux,.ai,.works,.about{padding-top:var(--space-section);padding-bottom:var(--space-section)}
 .say{padding-top:calc(var(--space-section) * .75)}
 .end{padding-top:var(--space-section)}.end .c{padding-top:calc(var(--space-section) * .6)}
-.grid{margin-top:32px;gap:32px var(--pad)}.deck{margin-top:56px}
+.grid{margin-top:32px;gap:32px var(--gap)}.deck{margin-top:56px}
 .ux ul,.ai table{margin-top:40px}
