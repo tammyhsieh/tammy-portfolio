@@ -15,7 +15,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 .foot{display:flex;justify-content:space-between;gap:16px}
 .hero{position:relative;overflow:hidden;touch-action:pan-y}.hero .intro{position:relative;z-index:3;align-self:flex-start}
 .stage-name{--sz:clamp(56px,6.6vw,96px);position:relative;margin-top:calc(var(--sz) * .55 + 36px);padding-bottom:clamp(28px,3vw,48px)}
-.mark{display:grid;grid-template-columns:.62fr .78fr .96fr .96fr .74fr;container-type:inline-size;transform-origin:left top;--base:1}
+.mark{display:grid;grid-template-columns:.62fr .78fr .96fr .96fr .74fr;container-type:inline-size;transform-origin:left top;--base:1}.stage-name{width:100%;max-width:920px}
 .mark span{display:flex;justify-content:center;align-items:flex-end;font-size:min(24.4cqw,40svh);line-height:.74;font-weight:900;height:.74em;cursor:default;user-select:none;-webkit-tap-highlight-color:transparent}
 .mark b{display:block;font-weight:inherit;transform-origin:50% 100%;transform:scaleY(var(--base))}
 .ico{position:absolute;left:var(--x);top:var(--y);z-index:4;width:var(--sz);aspect-ratio:1;padding:0;border:0;background:none;cursor:pointer;color:var(--c);font-family:inherit;-webkit-tap-highlight-color:transparent;animation:float 5s ease-in-out var(--d) infinite}
@@ -89,9 +89,9 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 @media(max-width:700px){.block{grid-template-columns:1fr}.meta{grid-template-columns:1fr 1fr}.nodes{flex-direction:column;gap:24px;align-items:flex-start}.nodes li+li::before{right:auto;left:30px;top:auto;bottom:100%;width:0;height:24px;border-top:0;border-left:1.5px solid #000}}
 /* ===== 字體系統：全站只用這一組。要調大小改這裡 ===== */
 :root{
-  --fs-display:clamp(40px,6.4vw,96px);  /* 作品內頁大標、頁尾標語 */
-  --fs-title:clamp(30px,4.2vw,60px);    /* 區塊標題 */
-  --fs-heading:clamp(20px,2vw,28px);    /* 小標、卡片標題、引言 */
+  --fs-display:clamp(36px,4.4vw,64px);  /* 作品內頁大標、頁尾標語 */
+  --fs-title:clamp(28px,3vw,44px);    /* 區塊標題 */
+  --fs-heading:clamp(19px,1.6vw,22px);    /* 小標、卡片標題、引言 */
   --fs-body:clamp(16px,1.25vw,18px);    /* 內文 */
   --fs-small:14px;                      /* 標籤、圖說、導覽 */
   --lh-tight:1.15;--lh-snug:1.35;--lh-body:1.6;
