@@ -15,7 +15,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 .foot{display:flex;justify-content:space-between;gap:16px}
 .hero{position:relative;overflow:hidden;touch-action:pan-y}.hero .intro{position:relative;z-index:3;align-self:flex-start}
 .stage-name{--sz:clamp(56px,6.6vw,96px);position:relative;margin-top:calc(var(--sz) * .55 + 36px);padding-bottom:clamp(28px,3vw,48px)}
-.mark{display:grid;grid-template-columns:.62fr .78fr .96fr .96fr .74fr;container-type:inline-size;transform-origin:left top;--base:1}.stage-name{width:100%;max-width:920px}
+.mark{display:grid;grid-template-columns:.62fr .78fr .96fr .96fr .74fr;container-type:inline-size;transform-origin:left top;--base:1}.stage-name{width:100%;max-width:820px}
 .mark span{display:flex;justify-content:center;align-items:flex-end;font-size:min(24.4cqw,40svh);line-height:.74;font-weight:900;height:.74em;cursor:default;user-select:none;-webkit-tap-highlight-color:transparent}
 .mark b{display:block;font-weight:inherit;transform-origin:50% 100%;transform:scaleY(var(--base))}
 .ico{position:absolute;left:var(--x);top:var(--y);z-index:4;width:var(--sz);aspect-ratio:1;padding:0;border:0;background:none;cursor:pointer;color:var(--c);font-family:inherit;-webkit-tap-highlight-color:transparent;animation:float 5s ease-in-out var(--d) infinite}
@@ -36,7 +36,7 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 .say{padding:9vh var(--pad) 18vh}
 .say h2{max-width:20em}.say span{opacity:.12}
 .ux{padding:6vh var(--pad) 18vh}.ux ul{list-style:none;margin-top:48px}.ux li{display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--gap);border-top:1px solid #000;padding:26px 0}.ux small{display:block;color:var(--g)}.ux li p{}.ux li div:last-child p{color:var(--accent)}@media(max-width:700px){.ux li{grid-template-columns:1fr;gap:12px}}
-.spec{height:320vh;background:var(--accent);color:#fff}
+.spec{height:240vh;background:var(--accent);color:#fff}
 .spec .pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:4vh;padding:56px var(--pad) var(--pad)}
 .cols{display:grid;grid-template-columns:1.2fr 1fr;gap:4vw;align-items:center}
 .flow{list-style:none}.flow li{opacity:.28;transition:opacity .2s}.flow li.on{opacity:1}
@@ -89,13 +89,13 @@ a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3
 @media(max-width:700px){.block{grid-template-columns:1fr}.meta{grid-template-columns:1fr 1fr}.nodes{flex-direction:column;gap:24px;align-items:flex-start}.nodes li+li::before{right:auto;left:30px;top:auto;bottom:100%;width:0;height:24px;border-top:0;border-left:1.5px solid #000}}
 /* ===== 字體系統：全站只用這一組。要調大小改這裡 ===== */
 :root{
-  --fs-display:clamp(36px,4.4vw,64px);  /* 作品內頁大標、頁尾標語 */
-  --fs-title:clamp(28px,3vw,44px);    /* 區塊標題 */
-  --fs-heading:clamp(19px,1.6vw,22px);    /* 小標、卡片標題、引言 */
+  --fs-display:clamp(34px,3.8vw,56px);  /* 作品內頁大標、頁尾標語 */
+  --fs-title:clamp(26px,2.6vw,38px);    /* 區塊標題 */
+  --fs-heading:clamp(18px,1.45vw,20px);    /* 小標、卡片標題、引言 */
   --fs-body:clamp(16px,1.25vw,18px);    /* 內文 */
   --fs-small:14px;                      /* 標籤、圖說、導覽 */
   --lh-tight:1.15;--lh-snug:1.35;--lh-body:1.6;
-  --space-section:clamp(72px,9vw,128px);
+  --space-section:clamp(48px,5vw,72px);
 }
 body,p,li,td,th,dd,dt,a,button{font-size:var(--fs-body);font-weight:400;line-height:var(--lh-body)}
 h1,h2,h3,h4{font-weight:500;letter-spacing:-.01em}
@@ -113,5 +113,5 @@ small,figcaption,.foot span,.nav a,.tag,.stat span,.go,.meta dt,thead th,.next s
 .say,.ux,.ai,.works,.about{padding-top:var(--space-section);padding-bottom:var(--space-section)}
 .say{padding-top:calc(var(--space-section) * .75)}
 .end{padding-top:var(--space-section)}.end .c{padding-top:calc(var(--space-section) * .6)}
-.grid{margin-top:32px;gap:32px var(--gap)}.deck{margin-top:56px}
-.ux ul,.ai table{margin-top:40px}
+.grid{margin-top:24px;gap:24px var(--gap)}.deck{margin-top:40px}
+.ux ul,.ai table{margin-top:28px}.view{padding-top:88px}.next{padding-top:var(--space-section);padding-bottom:var(--space-section)}
