@@ -608,8 +608,28 @@
   "Product designer, 8 major functions"
  ],
  [
-  "專案概述",
-  "Overview"
+  "摘要",
+  "Summary"
+ ],
+ [
+  "重新設計 AI 驅動醫院資訊系統的提醒與對比，讓干擾減少 30%。",
+  "Redesigned reminders and contrast in an AI-driven hospital system, with 30% fewer interruptions."
+ ],
+ [
+  "18／54",
+  "18 of 54"
+ ],
+ [
+  "項功能由我負責",
+  "functions I own"
+ ],
+ [
+  "干擾減少",
+  "fewer interruptions"
+ ],
+ [
+  "背景與角色",
+  "Context and role"
  ],
  [
   "AI 驅動的醫療平台。我參與將門診系統從設計推進到醫護人員日常使用。",
@@ -620,32 +640,72 @@
   "I own 18 of 54 functions, including platform-wide improvements such as personal preferences and two of the most complex modules, Prescription and Chemotherapy."
  ],
  [
-  "每個決策都要兼顧四個目標：操作更簡單、效率更高、病人安全與健保審查。",
-  "Every decision balances four goals: simpler operation, higher efficiency, patient safety and insurance claim review."
+  "問題",
+  "Problem"
  ],
  [
-  "挑戰：彈跳視窗太多",
-  "Challenge: too many pop-ups"
+  "彈跳視窗太多",
+  "Too many pop-ups"
  ],
  [
-  "將錯誤分類（全域、單一項目、提醒、警告、自動轉換），各自定義呈現與互動方式。",
-  "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction pattern."
+  "彈跳視窗不斷打斷醫護人員。",
+  "Pop-ups kept interrupting clinicians."
  ],
  [
-  "設計 5 種提醒樣式（含「inline error」與「widget inline」），讓使用者一眼看出是否需要處理。",
-  "Created five reminder types, including “inline error” and “widget inline”, to show whether attention is needed."
- ],
- [
-  "挑戰：對比不足",
-  "Challenge: low contrast"
+  "對比不足",
+  "Low contrast"
  ],
  [
   "使用者反映對比太低、眼睛痠痛。",
   "Users said contrast was too low and their eyes felt sore."
  ],
  [
+  "限制",
+  "Constraints"
+ ],
+ [
+  "每個決策都要兼顧四個目標：操作更簡單、效率更高、病人安全與健保審查。",
+  "Every decision balances four goals: simpler operation, higher efficiency, patient safety and insurance claim review."
+ ],
+ [
+  "過程與取捨",
+  "Process and trade-offs"
+ ],
+ [
+  "彈跳視窗太多",
+  "Too many pop-ups"
+ ],
+ [
+  "將錯誤分類（全域、單一項目、提醒、警告、自動轉換），各自定義呈現與互動方式。",
+  "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction pattern."
+ ],
+ [
+  "解法",
+  "Solution"
+ ],
+ [
+  "彈跳視窗太多",
+  "Too many pop-ups"
+ ],
+ [
+  "設計 5 種提醒樣式（含「inline error」與「widget inline」），讓使用者一眼看出是否需要處理。",
+  "Created five reminder types, including “inline error” and “widget inline”, to show whether attention is needed."
+ ],
+ [
+  "依干擾程度區分的提醒類型",
+  "Reminder types by intrusion level"
+ ],
+ [
+  "對比不足",
+  "Low contrast"
+ ],
+ [
   "新增高對比模式，以 APCA 檢核色彩 token，並用 CSS 濾鏡依硬體與使用者調整整體對比。",
   "Added a high contrast mode, checked color tokens with APCA, and used CSS filters to adjust overall contrast for different hardware and users."
+ ],
+ [
+  "檢核基礎色並調整整體對比",
+  "Checking base colors and adjusting overall contrast"
  ],
  [
   "成果",
@@ -656,16 +716,12 @@
   "fewer interruptions"
  ],
  [
-  "畫面",
-  "Screens"
+  "回顧",
+  "Reflection"
  ],
  [
-  "依干擾程度區分的提醒類型",
-  "Reminder types by intrusion level"
- ],
- [
-  "檢核基礎色並調整整體對比",
-  "Checking base colors and adjusting overall contrast"
+  "如果重做，會改什麼？學到什麼？",
+  "What would you change next time? What did you learn?"
  ],
  [
   "融入醫師看診流程的 AI 診斷編碼",
@@ -708,8 +764,20 @@
   "Product designer"
  ],
  [
-  "專案概述",
-  "Overview"
+  "摘要",
+  "Summary"
+ ],
+ [
+  "把 AI 診斷編碼放進醫師看診流程，目前 7 家醫院使用中。",
+  "Brought AI diagnosis coding into the doctor’s workflow, now in use at 7 hospitals."
+ ],
+ [
+  "家醫院使用中",
+  "hospitals using it"
+ ],
+ [
+  "背景與角色",
+  "Context and role"
  ],
  [
   "ICD 是國際通用的疾病診斷分類。AI ICD 讀取 SOAP 病歷並建議代碼，醫師可直接點選。",
@@ -720,8 +788,8 @@
   "Faster, more accurate coding helps prevent billing errors and wasted resources."
  ],
  [
-  "我主導 4 場以上易用性測試與 10 場以上使用者訪談，確認需求後，從資訊架構、互動設計一路做到驗收與回饋。",
-  "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then carried the work from information architecture and interaction design through acceptance testing and feedback."
+  "問題",
+  "Problem"
  ],
  [
   "讓醫師願意使用",
@@ -732,12 +800,44 @@
   "The feature sits inside the hospital system and needs an extra click."
  ],
  [
+  "限制",
+  "Constraints"
+ ],
+ [
+  "有哪些法規、健保審查、舊系統或時程限制？",
+  "What limits did regulation, insurance review, legacy systems or schedule set?"
+ ],
+ [
+  "過程與取捨",
+  "Process and trade-offs"
+ ],
+ [
+  "我主導 4 場以上易用性測試與 10 場以上使用者訪談，確認需求後，從資訊架構、互動設計一路做到驗收與回饋。",
+  "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then carried the work from information architecture and interaction design through acceptance testing and feedback."
+ ],
+ [
+  "解法",
+  "Solution"
+ ],
+ [
+  "讓醫師願意使用",
+  "Getting doctors to use it"
+ ],
+ [
   "在入口標示 AI 建議但尚未填入的診斷碼。",
   "Highlighted missing AI-recommended diagnosis codes at the entry point."
  ],
  [
   "AI 精準度超過 90% 的建議以閃爍提示。",
   "Added a flashing reminder for suggestions with over 90% AI precision."
+ ],
+ [
+  "提示有 AI 建議的入口按鈕",
+  "Entry button that flags AI suggestions"
+ ],
+ [
+  "高精準度建議的醒目標示",
+  "High precision suggestions highlighted"
  ],
  [
   "讓疾病分類人員願意使用",
@@ -752,24 +852,28 @@
   "Charted gains and losses in the inpatient system and offered ways to optimize them."
  ],
  [
-  "畫面",
-  "Screens"
- ],
- [
-  "提示有 AI 建議的入口按鈕",
-  "Entry button that flags AI suggestions"
- ],
- [
-  "高精準度建議的醒目標示",
-  "High precision suggestions highlighted"
- ],
- [
   "疾分人員端：對權重的影響",
   "Coder view showing the effect on claim weight"
  ],
  [
   "住院盈虧與調整選項",
   "Inpatient gains and losses with options"
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "家醫院使用中",
+  "hospitals using it"
+ ],
+ [
+  "回顧",
+  "Reflection"
+ ],
+ [
+  "如果重做，會改什麼？學到什麼？",
+  "What would you change next time? What did you learn?"
  ],
  [
   "讓振興醫院的就診旅程更順暢",
@@ -816,8 +920,20 @@
   "Product designer"
  ],
  [
-  "專案概述",
-  "Overview"
+  "摘要",
+  "Summary"
+ ],
+ [
+  "改善就診旅程的 App，每月 13,000 名活躍使用者。",
+  "An app that improves the patient journey, with 13,000 monthly active users."
+ ],
+ [
+  "每月活躍使用者",
+  "monthly active users"
+ ],
+ [
+  "背景與角色",
+  "Context and role"
  ],
  [
   "改善就診旅程的 App：從選擇醫師、看診前記錄症狀，到預約慢性處方箋領藥。",
@@ -832,12 +948,20 @@
   "I built a design system to speed up development and keep the product consistent."
  ],
  [
-  "挑戰：病人不知道該掛哪一科",
-  "Challenge: patients don’t know which department to book"
+  "問題",
+  "Problem"
+ ],
+ [
+  "病人不知道該掛哪一科",
+  "Patients don’t know which department to book"
  ],
  [
   "盤點現有服務流程找出缺口。",
   "Mapped the existing service to find the gap."
+ ],
+ [
+  "解法",
+  "Solution"
  ],
  [
   "依部位與症狀推薦科別與醫師。",
@@ -848,24 +972,20 @@
   "Let patients answer by voice before the visit, so doctors understand their condition."
  ],
  [
-  "成果",
-  "Results"
- ],
- [
-  "每月活躍使用者",
-  "monthly active users"
- ],
- [
-  "畫面",
-  "Screens"
- ],
- [
   "掛號流程",
   "Appointment booking flow"
  ],
  [
   "語音預問診",
   "Voice-based pre-visit intake"
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "每月活躍使用者",
+  "monthly active users"
  ],
  [
   "不寫程式就能建立醫院規則",
@@ -908,20 +1028,64 @@
   "Product designer"
  ],
  [
-  "專案概述",
-  "Overview"
+  "摘要",
+  "Summary"
  ],
  [
-  "健保審查與病人安全仰賴數百條規則。我設計一套工具，讓不會寫程式的人也能快速建立。",
-  "Insurance review and patient safety depend on hundreds of rules. I designed a tool that lets people without coding skills create them quickly."
+  "讓不會寫程式的人也能建立醫院規則的無程式碼工具。",
+  "A no-code tool that lets people without coding skills build hospital rules."
+ ],
+ [
+  "條已建立的規則",
+  "rules created"
+ ],
+ [
+  "6.5 分鐘",
+  "6.5 min"
+ ],
+ [
+  "建立一條新規則",
+  "to create a new rule"
+ ],
+ [
+  "背景與角色",
+  "Context and role"
  ],
  [
   "公司內第一套無程式碼的規則建立方式，兼顧可讀性、易用性與易管理。",
   "The first no-code method in-house, built to be readable, easy to use and easy to manage."
  ],
  [
-  "挑戰：涵蓋各種條件與結果",
-  "Challenge: cover every condition and result"
+  "問題",
+  "Problem"
+ ],
+ [
+  "健保審查與病人安全仰賴數百條規則。我設計一套工具，讓不會寫程式的人也能快速建立。",
+  "Insurance review and patient safety depend on hundreds of rules. I designed a tool that lets people without coding skills create them quickly."
+ ],
+ [
+  "限制",
+  "Constraints"
+ ],
+ [
+  "有哪些法規、健保審查、舊系統或時程限制？",
+  "What limits did regulation, insurance review, legacy systems or schedule set?"
+ ],
+ [
+  "過程與取捨",
+  "Process and trade-offs"
+ ],
+ [
+  "考慮過哪些方案？淘汰了什麼、為什麼？可放流程圖或狀態表。",
+  "Which options did you consider? What did you drop, and why? Add a flow or state table."
+ ],
+ [
+  "解法",
+  "Solution"
+ ],
+ [
+  "涵蓋各種條件與結果",
+  "Cover every condition and result"
  ],
  [
   "條件元件：if、else if 與 else。",
@@ -940,6 +1104,22 @@
   "Variables for quickly creating or editing identical conditions."
  ],
  [
+  "建立 if、else if 與 else",
+  "Building if, else if and else"
+ ],
+ [
+  "and／or 複合條件",
+  "Compound conditions with and / or"
+ ],
+ [
+  "數學函式",
+  "Math functions"
+ ],
+ [
+  "變數",
+  "Variables"
+ ],
+ [
   "成果",
   "Results"
  ],
@@ -956,24 +1136,12 @@
   "to create a new rule"
  ],
  [
-  "畫面",
-  "Screens"
+  "回顧",
+  "Reflection"
  ],
  [
-  "建立 if、else if 與 else",
-  "Building if, else if and else"
- ],
- [
-  "and／or 複合條件",
-  "Compound conditions with and / or"
- ],
- [
-  "數學函式",
-  "Math functions"
- ],
- [
-  "變數",
-  "Variables"
+  "如果重做，會改什麼？學到什麼？",
+  "What would you change next time? What did you learn?"
  ],
  [
   "用手機管理互動顯示器",
@@ -992,16 +1160,44 @@
   "Mobile app"
  ],
  [
-  "專案概述",
-  "Overview"
+  "摘要",
+  "Summary"
+ ],
+ [
+  "用手機遠端管理互動顯示器的 App。",
+  "A mobile app for managing interactive displays remotely."
+ ],
+ [
+  "背景與角色",
+  "Context and role"
  ],
  [
   "遠端管理互動式觸控顯示器（IFP）的行動 App，可控制內容、設定與顯示功能。",
   "A mobile app that manages interactive flat panels (IFPs) remotely, controlling content, settings and display functions."
  ],
  [
+  "問題",
+  "Problem"
+ ],
+ [
+  "使用者卡在哪裡？附上訪談發現或舊畫面。",
+  "Where did users get stuck? Add interview findings or old screens."
+ ],
+ [
+  "解法",
+  "Solution"
+ ],
+ [
   "介面適應不同手機尺寸，以任務導向設計簡化操作流程。",
   "The interface adapts to different phone sizes and follows a task-oriented design to streamline workflows."
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "數字怎麼量的？使用者回饋了什麼？",
+  "How were the results measured? What did users say?"
  ],
  [
   "一個後台管理所有辦公設備",

@@ -37,6 +37,8 @@ function route(){
 addEventListener('hashchange',route);
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
 document.fonts&&document.fonts.ready.then(req);route();draw();
+// 草稿區塊：網址加 ?draft=1 才顯示
+if(new URLSearchParams(location.search).has('draft'))document.documentElement.classList.add('draft');
 // 中英切換
 const root=document.documentElement,lang=$('.lang'),titles={en:document.title,zh:'Tammy Hsieh，產品與 UX 設計師'};
 function setLang(l){

@@ -5,12 +5,14 @@ const grid=document.querySelector('.works .grid'),profile=document.getElementByI
 // 文字可以寫成 {zh, en}（會跟著語言切換），不需翻譯的直接寫字串
 const t=v=>v&&typeof v==='object'?`<t-zh>${v.zh}</t-zh><t-en>${v.en}</t-en>`:(v??'');
 const alt=v=>v&&typeof v==='object'?`alt="${v.en}" data-zh-alt="${v.zh}"`:`alt="${v||''}"`;
-const section=s=>`<section class="block"><h2>${t(s.title)}</h2><div>${
+const body=s=>`${
   (s.text||[]).map(v=>`<p>${t(v)}</p>`).join('')}${
   s.list?`<ul class="rules">${s.list.map(v=>`<li>${t(v)}</li>`).join('')}</ul>`:''}${
   (s.stats||[]).map(x=>`<p class="sus">${t(x.number)} <span>${t(x.label)}</span></p>`).join('')}${
-  (s.images||[]).map(i=>`<figure><img src="${i.src}" ${alt(i.caption)} loading="lazy">${i.caption?`<figcaption>${t(i.caption)}</figcaption>`:''}</figure>`).join('')
-}</div></section>`;
+  (s.images||[]).map(i=>`<figure><img src="${i.src}" ${alt(i.caption)} loading="lazy">${i.caption?`<figcaption>${t(i.caption)}</figcaption>`:''}</figure>`).join('')}`;
+// draft: true 的區塊只有網址加 ?draft=1 時才顯示
+const section=s=>`<section class="block${s.draft?' draft':''}"><h2>${t(s.title)}</h2><div>${body(s)}${
+  (s.groups||[]).map(g=>`<h3>${t(g.title)}</h3>${body(g)}`).join('')}</div></section>`;
 list.forEach((p,i)=>{
   const next=list[(i+1)%list.length];
   const stat=p.stat?`<p class="stat"><b>${t(p.stat.number)}</b> <span>${t(p.stat.label)}</span></p>`:'';

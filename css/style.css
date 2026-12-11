@@ -121,3 +121,7 @@ html:not([lang^=zh]) t-zh,html[lang^=zh] t-en{display:none!important}
 html[lang^=zh] h1,html[lang^=zh] h2,html[lang^=zh] h3{letter-spacing:0;text-wrap:balance}
 .nav .lang{margin-left:clamp(8px,1.6vw,18px);padding:0 0 0 clamp(8px,1.6vw,18px);border:0;border-left:1px solid #ccc;background:none;color:inherit;font-family:inherit;font-size:var(--fs-small);cursor:pointer;white-space:nowrap}
 .lang b{font-weight:400;opacity:.45}.lang b.on{font-weight:900;opacity:1}
+/* ===== 專案內頁架構 ===== */
+.block h3{margin:24px 0 8px;font-weight:800}.block h3:first-child{margin-top:0}
+.block .sus{display:inline-block;vertical-align:top;margin:12px 48px 8px 0}.sus span{display:block}
+.block.draft{display:none}html.draft .block.draft{display:grid;background:#fff4c2;padding-left:16px;padding-right:16px}

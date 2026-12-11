@@ -59,3 +59,11 @@
 - 檢查漏改：`python3 tools/check_i18n.py`；確認沒問題後 `python3 tools/check_i18n.py --ok`。
 
 手動打字修改時英文不會自動更新，要請 Cursor 同步，發布前請看過翻譯。
+
+## 專案內頁架構
+
+摘要 → 背景與角色 → 問題 → 限制 → 過程與取捨 → 解法 → 成果 → 回顧。
+
+- 每個區塊是 `js/projects.js` 裡 `sections` 的一項；區塊內的小標寫在 `groups`。
+- 還沒寫的區塊標了 `"draft": true`，一般訪客看不到。網址加 `?draft=1`（例如 `index.html?draft=1#icd`）可以看到黃底的提示問題。
+- 填寫時：把提示問題換成你的內容（中英文都要），刪掉 `"draft": true`。
