@@ -67,14 +67,6 @@ icos.forEach(el=>{
   el.addEventListener('focus',()=>{if(el.matches(':focus-visible'))pick(el)});
   el.addEventListener('blur',()=>pick(null));
 });
-// 公仔的眼睛看向游標
-const face=$('.face svg'),irises=$$('.face .iris');
-addEventListener('pointermove',e=>{
-  if(!face||!face.getClientRects().length)return;
-  const r=face.getBoundingClientRect(),u=r.width/200;
-  irises.forEach(g=>{
-    const dx=e.clientX-(r.left+g.dataset.x*u),dy=e.clientY-(r.top+g.dataset.y*u),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/220);
-    g.setAttribute('transform',`translate(${dx/d*k*3.2} ${dy/d*k*1.8})`);
-  });
-},{passive:true});
+// 設計年資從 2018 年起算
+$$('.yrs').forEach(e=>e.textContent=new Date().getFullYear()-2018);
 })();
