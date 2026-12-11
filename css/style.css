@@ -116,3 +116,8 @@ small,figcaption,.foot span,.nav a,.tag,.stat span,.go,.meta dt,thead th,.next s
 .end{padding-top:var(--space-section)}.end .c{padding-top:calc(var(--space-section) * .6)}
 .grid{margin-top:24px;gap:24px var(--gap)}.deck{margin-top:40px}
 .ux ul,.ai table{margin-top:28px}.view{padding-top:88px}.next{padding-top:var(--space-section);padding-bottom:var(--space-section)}
+/* ===== 中英切換 ===== */
+html:not([lang^=zh]) t-zh,html[lang^=zh] t-en{display:none!important}
+html[lang^=zh] h1,html[lang^=zh] h2,html[lang^=zh] h3{letter-spacing:0;text-wrap:balance}
+.nav .lang{margin-left:clamp(8px,1.6vw,18px);padding:0 0 0 clamp(8px,1.6vw,18px);border:0;border-left:1px solid #ccc;background:none;color:inherit;font-family:inherit;font-size:var(--fs-small);cursor:pointer;white-space:nowrap}
+.lang b{font-weight:400;opacity:.45}.lang b.on{font-weight:900;opacity:1}

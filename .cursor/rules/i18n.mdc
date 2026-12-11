@@ -1,0 +1,17 @@
+---
+description: 中英雙語同步規則
+alwaysApply: true
+---
+# 中英雙語
+這個網站每段文字都有中文和英文兩版，修改時必須一起更新。
+
+- `index.html`：`<t-zh>中文</t-zh><t-en>English</t-en>` 成對出現。
+- `js/projects.js`：`{ "zh": "中文", "en": "English" }`。
+- 圖片與按鈕的說明文字：英文寫在 `alt` / `aria-label`，中文寫在 `data-zh-alt` / `data-zh-aria-label`。
+
+## 修改時
+1. 使用者改了中文，就同步改同一組的英文（反過來也是），不要只改一邊。
+2. 使用者說「同步英文」：執行 `python3 tools/check_i18n.py` 找出漏改的段落，逐一更新英文。
+3. 翻譯語氣：英文用美式拼法、簡潔的產品設計師口吻；中文用台灣繁體中文，全形標點。
+4. 產品名、公司名、工具名（xHIS、AI ICD、Figma 等）不翻譯。數字與事實兩邊必須一致，不可自行增減。
+5. 改完後執行 `python3 tools/check_i18n.py --ok` 記錄目前版本。

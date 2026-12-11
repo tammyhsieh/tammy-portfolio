@@ -48,3 +48,14 @@
 ## 可以直接貼給 Cursor 的指令
 - 「讀 README.md，幫我在 projects.js 的 mesh 專案加上 Overview、Challenge、Screens 三段，內容如下：…」
 - 「把 img/ 裡 mesh_ 開頭的圖片加到 mesh 的 Screens 段落。」
+
+## 中英雙語
+
+右上角「EN／中」切換，預設英文；網址加 `?lang=zh` 可直接開中文版。
+
+- 首頁與經歷文字在 `index.html`，寫法是 `<t-zh>中文</t-zh><t-en>English</t-en>`。
+- 作品內容在 `js/projects.js`，寫法是 `{ "zh": "中文", "en": "English" }`。
+- 改完中文後，在 Cursor 對 AI 說「同步英文」（規則在 `.cursor/rules/i18n.mdc`）。
+- 檢查漏改：`python3 tools/check_i18n.py`；確認沒問題後 `python3 tools/check_i18n.py --ok`。
+
+手動打字修改時英文不會自動更新，要請 Cursor 同步，發布前請看過翻譯。

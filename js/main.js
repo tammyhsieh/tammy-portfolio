@@ -3,9 +3,12 @@
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const say=$('[data-words]');
-say.setAttribute('aria-label',say.textContent);
-say.innerHTML=[...say.textContent].map(c=>`<span aria-hidden="true">${c}</span>`).join('');
-const chars=[...say.children],mark=$('.mark'),logo=$('.logo');
+say.querySelectorAll('t-zh,t-en').forEach(el=>{
+  el.dataset.text=el.textContent;
+  el.innerHTML=[...el.textContent].map(c=>`<span aria-hidden="true">${c}</span>`).join('');
+});
+let chars=[];
+const mark=$('.mark'),logo=$('.logo');
 const spec=$('.spec'),nodes=$$('.flow li'),panels=$$('.panel'),home=$('#home'),views=$$('.view'),nav=$('.nav');
 const clamp=v=>Math.max(0,Math.min(1,v));
 function draw(){
@@ -34,6 +37,24 @@ function route(){
 addEventListener('hashchange',route);
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
 document.fonts&&document.fonts.ready.then(req);route();draw();
+// 中英切換
+const root=document.documentElement,lang=$('.lang'),titles={en:document.title,zh:'Tammy Hsieh，產品與 UX 設計師'};
+function setLang(l){
+  const zh=l==='zh';root.lang=zh?'zh-Hant':'en';document.title=titles[l];
+  ['alt','aria-label'].forEach(a=>$$(`[data-zh-${a}]`).forEach(el=>{
+    if(!el.hasAttribute('data-en-'+a))el.setAttribute('data-en-'+a,el.getAttribute(a));
+    el.setAttribute(a,el.getAttribute(`data-${zh?'zh':'en'}-${a}`));
+  }));
+  lang.querySelectorAll('b').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  const words=say.querySelector(zh?'t-zh':'t-en');
+  chars=[...words.children];say.setAttribute('aria-label',words.dataset.text);
+  try{localStorage.setItem('lang',l)}catch(e){}
+  req();
+}
+lang.addEventListener('click',()=>setLang(root.lang==='en'?'zh':'en'));
+let saved=new URLSearchParams(location.search).get('lang');
+try{saved=saved||localStorage.getItem('lang')}catch(e){}
+setLang(saved==='zh'?'zh':'en');
 // 首屏圖示：滑過或點擊時播放各自的小動畫
 const hero=$('.hero'),icos=$$('.ico');
 const pick=ico=>icos.forEach(k=>k.classList.toggle('on',k===ico));

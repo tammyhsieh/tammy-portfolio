@@ -1,0 +1,1058 @@
+[
+ [
+  "作品",
+  "Work"
+ ],
+ [
+  "流程",
+  "Process"
+ ],
+ [
+  "關於",
+  "About"
+ ],
+ [
+  "聯絡",
+  "Contact"
+ ],
+ [
+  "做出讓人記得住的產品。",
+  "Creating products that don’t blend in."
+ ],
+ [
+  "Tammy Hsieh，專注複雜系統的產品／UX 設計師。",
+  "Tammy Hsieh, Product/UX designer for complex systems."
+ ],
+ [
+  "聊聊合作",
+  "Let’s talk"
+ ],
+ [
+  "研究",
+  "Research"
+ ],
+ [
+  "流程",
+  "Flows"
+ ],
+ [
+  "規格",
+  "Specs"
+ ],
+ [
+  "原型",
+  "Prototype"
+ ],
+ [
+  "測試",
+  "Testing"
+ ],
+ [
+  "醫療、IoT、SaaS 與 AI",
+  "Healthcare, IoT, SaaS and AI"
+ ],
+ [
+  "7 年以上設計經驗",
+  "7+ years in design"
+ ],
+ [
+  "從醫院系統到連網裝置，我設計過 7 款以上產品，橫跨醫療、IoT、CRM 與企業 SaaS。我把複雜的規則轉化成清楚好用的體驗，並運用 AI 把產品做得更好。",
+  "From hospital systems to connected devices, I’ve designed 7+ products across healthcare, IoT, CRM and enterprise SaaS. I turn complex rules into clear experiences, and use AI to build them better."
+ ],
+ [
+  "每個改動都有理由",
+  "Every change has a reason"
+ ],
+ [
+  "觀察",
+  "What we saw"
+ ],
+ [
+  "訪談 15 位以上 HIS 使用者",
+  "Interviews with 15+ HIS users"
+ ],
+ [
+  "設計決策",
+  "Design decision"
+ ],
+ [
+  "重新設計使用流程",
+  "New user flow"
+ ],
+ [
+  "成果",
+  "Result"
+ ],
+ [
+  "點擊次數比原系統少 40%",
+  "40% fewer clicks than the original system"
+ ],
+ [
+  "觀察",
+  "What we saw"
+ ],
+ [
+  "彈跳視窗不斷打斷醫護人員",
+  "Pop-ups kept interrupting clinicians"
+ ],
+ [
+  "設計決策",
+  "Design decision"
+ ],
+ [
+  "新增「inline error」行內提醒",
+  "A new “inline error” reminder"
+ ],
+ [
+  "成果",
+  "Result"
+ ],
+ [
+  "干擾減少 30%",
+  "30% fewer interruptions"
+ ],
+ [
+  "觀察",
+  "What we saw"
+ ],
+ [
+  "醫師需要更好的用藥建議",
+  "Doctors needed better drug suggestions"
+ ],
+ [
+  "設計決策",
+  "Design decision"
+ ],
+ [
+  "優化推薦流程的介面",
+  "UI improvements to the recommendation flow"
+ ],
+ [
+  "成果",
+  "Result"
+ ],
+ [
+  "使用者滿意度提升 23%",
+  "23% higher user satisfaction"
+ ],
+ [
+  "從研究到交付",
+  "From research to handoff"
+ ],
+ [
+  "研究",
+  "Research"
+ ],
+ [
+  "使用者流程",
+  "User flows"
+ ],
+ [
+  "規格制定",
+  "Specification"
+ ],
+ [
+  "介面與原型",
+  "UI and prototype"
+ ],
+ [
+  "易用性測試",
+  "Usability testing"
+ ],
+ [
+  "交付與驗收",
+  "Handoff and QA"
+ ],
+ [
+  "從使用者開始",
+  "Start with the people"
+ ],
+ [
+  "釐清每一步存在的理由",
+  "Why each step exists"
+ ],
+ [
+  "補齊畫面上看不到的細節",
+  "Cover what screens don’t show"
+ ],
+ [
+  "做出看得到、點得到的版本",
+  "Something to see and click"
+ ],
+ [
+  "觀察使用者卡在哪裡",
+  "Watch where people struggle"
+ ],
+ [
+  "讓工程師能順利開發",
+  "So engineers can build it"
+ ],
+ [
+  "設計 AI 產品，也用 AI 做設計",
+  "Designing AI products, and designing with AI"
+ ],
+ [
+  "我為臨床工作打造過多項 AI 功能，包含 <a href=\"#icd\">ICD 代碼推薦</a>與用藥推薦，皆整合在 <a href=\"#xhis\">AI 驅動的醫院資訊系統</a>中。",
+  "I’ve shipped AI features for clinical work, including <a href=\"#icd\">ICD code recommendation</a> and drug recommendation, within an <a href=\"#xhis\">AI-driven hospital information system</a>."
+ ],
+ [
+  "AI 是我日常工作的一部分，從研究彙整、規格、原型到測試都會用到。我用 Claude Skills 建立自己的工作流程，並以 Cursor 與 Figma 製作原型。",
+  "AI is part of my daily practice, from research synthesis to specs, prototypes and testing. I build my own workflows with Claude Skills and prototype with Cursor and Figma."
+ ],
+ [
+  "階段",
+  "Stage"
+ ],
+ [
+  "AI 協助",
+  "AI helps with"
+ ],
+ [
+  "我把關",
+  "What I check"
+ ],
+ [
+  "研究",
+  "Research"
+ ],
+ [
+  "將逐字稿歸納成主題",
+  "Sorting transcripts into themes"
+ ],
+ [
+  "逐一比對主題與受訪者原話",
+  "Every theme against the original quotes"
+ ],
+ [
+  "規格",
+  "Specs"
+ ],
+ [
+  "列出邊界情境、草擬狀態表",
+  "Listing edge cases, drafting state tables"
+ ],
+ [
+  "商業規則與取捨",
+  "Business rules and trade-offs"
+ ],
+ [
+  "原型",
+  "Prototype"
+ ],
+ [
+  "用 AI 程式工具做出可操作版本",
+  "Building a working version with AI coding tools"
+ ],
+ [
+  "流程、無障礙與行動裝置表現",
+  "Flow, accessibility and mobile behavior"
+ ],
+ [
+  "產出測試清單、比對文案",
+  "Generating test lists, comparing copy"
+ ],
+ [
+  "逐項執行測試並排定問題優先序",
+  "Running each test and ranking issues"
+ ],
+ [
+  "作品",
+  "Works"
+ ],
+ [
+  "查看完整設計流程（PDF）",
+  "See my full design process (PDF)"
+ ],
+ [
+  "工業設計出身，選擇投入複雜系統。",
+  "Industrial designer by training. Complex systems by choice."
+ ],
+ [
+  "我是 Tammy。一開始設計的是拿在手上的東西，現在設計的是大家整天在用的工作系統。我問的問題沒有變：使用者能不能不假思索就會用？",
+  "I’m Tammy. I started out designing things you can hold. Today I design the systems people work in all day, and I still ask the same question: can someone use this without thinking twice?"
+ ],
+ [
+  "從實體產品開始",
+  "Objects first"
+ ],
+ [
+  "我主修工業設計，每個造型都要有存在的理由。研究所期間接觸服務設計，並獲得 iF 新秀獎。",
+  "I studied industrial design, where every shape has to earn its place. My master’s years added service design and an iF Talent Award."
+ ],
+ [
+  "走進連網世界",
+  "Into connected things"
+ ],
+ [
+  "在 Powertech 期間，我設計控制門窗與攝影機的 IoT App，並建立團隊第一套設計系統。",
+  "At Powertech, I designed an IoT app for doors, windows and cameras, and built the team’s first design system."
+ ],
+ [
+  "不容出錯的領域",
+  "Where mistakes matter"
+ ],
+ [
+  "在華碩，我設計醫院系統與 AI 推薦功能。更少的點擊與彈窗，讓醫護人員更從容。",
+  "At ASUS, I designed hospital systems and AI recommendations. Fewer clicks and fewer pop-ups meant calmer clinicians."
+ ],
+ [
+  "大規模裝置管理",
+  "Devices at scale"
+ ],
+ [
+  "在 ViewSonic 與現職 ADP，我設計團隊管理螢幕、辦公設備與電子標籤的方式。",
+  "At ViewSonic, and now at ADP, I design how teams manage screens, office devices and electronic tags."
+ ],
+ [
+  "完整經歷",
+  "Full profile"
+ ],
+ [
+  "回首頁",
+  "Back to home"
+ ],
+ [
+  "跨產業的問題解決者",
+  "Problem solver across industries"
+ ],
+ [
+  "關於",
+  "About"
+ ],
+ [
+  "我為重視細節的領域設計以使用者為中心的產品：醫院系統、連網裝置與企業平台。",
+  "I design user-centered products for domains where details matter: hospital systems, connected devices and enterprise platforms."
+ ],
+ [
+  "7 年多來專注於 UI/UX 設計、產品策略與設計系統，合作對象從早期新創到國際品牌，並將 AI 導入每個工作階段。",
+  "Over 7+ years I’ve specialized in UI/UX design, product strategy and design systems, working with teams from early-stage startups to global brands. I bring AI into each stage of the work."
+ ],
+ [
+  "ADP 產品設計師",
+  "Product designer, ADP"
+ ],
+ [
+  "2026 年 1 月至今",
+  "January 2026 to present"
+ ],
+ [
+  "設計集中管理辦公室設備的管理後台。",
+  "Designing an admin console that manages office devices in one place."
+ ],
+ [
+  "設計電子標籤的企業客戶管理與裝置新增註冊系統。",
+  "Designing business customer management and new device registration for electronic tags."
+ ],
+ [
+  "設計電子標籤裝置管理與推播後台。",
+  "Designing the back office that manages electronic tag devices and pushes content to them."
+ ],
+ [
+  "ViewSonic 產品設計師",
+  "Product designer, ViewSonic"
+ ],
+ [
+  "2024 年 9 月至 2026 年 1 月",
+  "September 2024 to January 2026"
+ ],
+ [
+  "裝置管理工具（網頁與 App）",
+  "Device management tool, web and app"
+ ],
+ [
+  "主導首場跨部門對齊工作坊，透過旅程地圖、利害關係人訪談與服務藍圖凝聚願景、找出未被滿足的需求。",
+  "Led the first cross-functional alignment workshop to unify vision and find unmet needs through journey mapping, stakeholder interviews and service blueprinting."
+ ],
+ [
+  "進行競品分析找出具商業價值的機會，並設計協助 IT 團隊監控裝置的管理工具。",
+  "Ran competitive analysis to find commercially valuable opportunities, and designed management tools that help IT teams monitor and control devices."
+ ],
+ [
+  "推動產品符合 WCAG 無障礙標準。",
+  "Led the initiative to make the product meet WCAG accessibility standards."
+ ],
+ [
+  "華碩 AICS 產品設計師",
+  "Product designer, ASUS AICS"
+ ],
+ [
+  "2020 年 10 月至 2024 年 7 月",
+  "October 2020 to July 2024"
+ ],
+ [
+  "AI ICD 推薦",
+  "AI ICD recommendation"
+ ],
+ [
+  "設計依病歷向醫師推薦疾病代碼的 AI 功能。",
+  "Designed an AI feature that recommends disease codes to physicians from medical records."
+ ],
+ [
+  "進行 15 場以上質化訪談與 A/B 測試，提升 7 家醫學中心的易用性與使用率。",
+  "Ran 15+ qualitative interviews and A/B tests to improve usability and adoption across 7 medical centers."
+ ],
+ [
+  "AI 用藥推薦",
+  "AI drug recommendation"
+ ],
+ [
+  "設計依病歷向醫師推薦合適藥品的 AI 功能。",
+  "Designed an AI feature that recommends suitable drugs to physicians from medical records."
+ ],
+ [
+  "透過介面優化讓使用者滿意度提升 23%。",
+  "Raised user satisfaction by 23% through UI enhancements."
+ ],
+ [
+  "AI 驅動的醫院資訊系統",
+  "AI-driven hospital information system"
+ ],
+ [
+  "負責藥品處方、個人化設定、癌症化療、過敏與端到端流程。",
+  "Owned Drug Prescription, Customized Settings, Cancer Chemotherapy, Allergy and the end-to-end flow."
+ ],
+ [
+  "建置教學網站，觸及全部 HIS 使用者（800 位以上）。",
+  "Built a tutorial website reaching all HIS users (800+)."
+ ],
+ [
+  "訪談 15 位以上使用者，設計出點擊數比原流程少 40% 的新流程。",
+  "Interviewed 15+ users and designed a new flow with 40% fewer clicks than the original."
+ ],
+ [
+  "與團隊設計「inline error」，彈窗干擾減少 30%。",
+  "Designed “inline error” with the team, cutting pop-up interruptions by 30%."
+ ],
+ [
+  "用 CSS 濾鏡調整色彩對比，提升體驗與滿意度。",
+  "Used CSS filters to adjust color contrast, improving experience and satisfaction."
+ ],
+ [
+  "建立、發布與管理醫院規則的無程式碼工具，已建立 16,000 條以上規則。",
+  "A no-code tool to create, publish and manage hospital rules, with 16,000+ rules established."
+ ],
+ [
+  "HIS 的表單工具，SUS 分數高於平均，已建立近 200 張表單。",
+  "A form tool for the HIS with an above-average SUS score and nearly 200 forms created."
+ ],
+ [
+  "振興醫院健康照護 App",
+  "Healthcare app for Cheng Hsin Hospital"
+ ],
+ [
+  "建立第一套設計系統，並導入色彩檢核工具回應對比問題。",
+  "Built the first design system and introduced a color-checking tool to address contrast feedback."
+ ],
+ [
+  "Powertech UX 設計師",
+  "UX designer, Powertech"
+ ],
+ [
+  "2018 年 9 月至 2020 年 9 月",
+  "September 2018 to September 2020"
+ ],
+ [
+  "IoT 遠端控制 App",
+  "IoT remote control app"
+ ],
+ [
+  "遠端控制電動門、窗與攝影機。",
+  "Remote control for electric doors, windows and cameras."
+ ],
+ [
+  "建立第一套設計系統，導入設計思考與 UX 研究。",
+  "Established the first design system and introduced design thinking and UX research."
+ ],
+ [
+  "運用 Kano 分析協助團隊逐步優化產品。",
+  "Used Kano analysis to help the team optimize the product step by step."
+ ],
+ [
+  "華碩平面設計師",
+  "Graphic designer, ASUS"
+ ],
+ [
+  "2015 年 11 月至 2016 年 11 月",
+  "November 2015 to November 2016"
+ ],
+ [
+  "ZenFone 主題",
+  "ZenFone themes"
+ ],
+ [
+  "設計的 ZenFone 主題連續一整月名列銷售前 5。",
+  "My ZenFone themes ranked in the top 5 in sales for a full month."
+ ],
+ [
+  "獲獎",
+  "Recognition"
+ ],
+ [
+  "2017 iF 新秀獎，服務設計類 Top 68",
+  "iF Talent Award 2017, Top 68 in Service Design"
+ ],
+ [
+  "華碩 AICS 季度優秀員工",
+  "ASUS AICS Best Employee of the Quarter"
+ ],
+ [
+  "學歷",
+  "Education"
+ ],
+ [
+  "國立臺北科技大學工業設計碩士，2016–2018",
+  "M.S. Industrial Design, National Taipei University of Technology, 2016 to 2018"
+ ],
+ [
+  "銘傳大學工業設計學士，2012–2016",
+  "B.S. Industrial Design, Ming Chuan University, 2012 to 2016"
+ ],
+ [
+  "技能",
+  "Skills"
+ ],
+ [
+  "研究",
+  "Research"
+ ],
+ [
+  "使用者訪談、場域觀察、旅程地圖、服務藍圖、競品分析、Kano 分析、易用性測試、SUS",
+  "User interviews, field observation, journey mapping, service blueprinting, competitive analysis, Kano analysis, usability testing, SUS"
+ ],
+ [
+  "設計",
+  "Design"
+ ],
+ [
+  "介面與互動設計、資訊架構、設計系統、無障礙（WCAG）、網頁與 App 設計、工業設計",
+  "UI and interaction design, information architecture, design systems, accessibility (WCAG), web and app design, industrial design"
+ ],
+ [
+  "產品與交付",
+  "Product and delivery"
+ ],
+ [
+  "產品策略、工作坊引導、PRD 與規格、驗收標準、UX 寫作、SaaS 服務設計",
+  "Product strategy, workshop facilitation, PRDs and specs, acceptance criteria, UX writing, SaaS service design"
+ ],
+ [
+  "AI 與工具",
+  "AI and tools"
+ ],
+ [
+  "Claude 與 Claude Skills、Cursor、Figma、FigJam、Notion",
+  "Claude and Claude Skills, Cursor, Figma, FigJam, Notion"
+ ],
+ [
+  "同事回饋",
+  "From a colleague"
+ ],
+ [
+  "「專案節奏很快，Tammy 全程支援整個設計團隊，工作上也始終抱持開放的心態。」",
+  "“The project moved fast, and Tammy supported the whole design team throughout. She also brings an open mind to her work.”"
+ ],
+ [
+  "華碩設計主管",
+  "Design lead, ASUS"
+ ],
+ [
+  "一起打造下一個作品。",
+  "Let’s build the next one."
+ ],
+ [
+  "寄信給我",
+  "Email me"
+ ],
+ [
+  "AI 驅動的醫院資訊系統",
+  "An AI-driven hospital information system"
+ ],
+ [
+  "醫療 SaaS",
+  "Healthcare SaaS"
+ ],
+ [
+  "項功能由我負責",
+  "functions I own"
+ ],
+ [
+  "專案類型",
+  "Project type"
+ ],
+ [
+  "SaaS 平台",
+  "SaaS platform"
+ ],
+ [
+  "期間",
+  "Timeline"
+ ],
+ [
+  "2022 年至今",
+  "2022 onward"
+ ],
+ [
+  "現況",
+  "Status"
+ ],
+ [
+  "1 家醫院使用中",
+  "In use at 1 hospital"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師，負責 8 項主要功能",
+  "Product designer, 8 major functions"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "AI 驅動的醫療平台。我參與將門診系統從設計推進到醫護人員日常使用。",
+  "An AI-driven healthcare platform. I helped take the outpatient system from design into daily use by medical staff."
+ ],
+ [
+  "54 項功能中我負責 18 項，包含個人化設定等全平台優化，以及最複雜的兩個模組：處方與化療。",
+  "I own 18 of 54 functions, including platform-wide improvements such as personal preferences and two of the most complex modules, Prescription and Chemotherapy."
+ ],
+ [
+  "每個決策都要兼顧四個目標：操作更簡單、效率更高、病人安全與健保審查。",
+  "Every decision balances four goals: simpler operation, higher efficiency, patient safety and insurance claim review."
+ ],
+ [
+  "挑戰：彈跳視窗太多",
+  "Challenge: too many pop-ups"
+ ],
+ [
+  "將錯誤分類（全域、單一項目、提醒、警告、自動轉換），各自定義呈現與互動方式。",
+  "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction pattern."
+ ],
+ [
+  "設計 5 種提醒樣式（含「inline error」與「widget inline」），讓使用者一眼看出是否需要處理。",
+  "Created five reminder types, including “inline error” and “widget inline”, to show whether attention is needed."
+ ],
+ [
+  "挑戰：對比不足",
+  "Challenge: low contrast"
+ ],
+ [
+  "使用者反映對比太低、眼睛痠痛。",
+  "Users said contrast was too low and their eyes felt sore."
+ ],
+ [
+  "新增高對比模式，以 APCA 檢核色彩 token，並用 CSS 濾鏡依硬體與使用者調整整體對比。",
+  "Added a high contrast mode, checked color tokens with APCA, and used CSS filters to adjust overall contrast for different hardware and users."
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "干擾減少",
+  "fewer interruptions"
+ ],
+ [
+  "畫面",
+  "Screens"
+ ],
+ [
+  "依干擾程度區分的提醒類型",
+  "Reminder types by intrusion level"
+ ],
+ [
+  "檢核基礎色並調整整體對比",
+  "Checking base colors and adjusting overall contrast"
+ ],
+ [
+  "融入醫師看診流程的 AI 診斷編碼",
+  "AI diagnosis coding inside the doctor’s workflow"
+ ],
+ [
+  "醫療 SaaS",
+  "Healthcare SaaS"
+ ],
+ [
+  "家醫院使用中",
+  "hospitals using it"
+ ],
+ [
+  "專案類型",
+  "Project type"
+ ],
+ [
+  "期間",
+  "Timeline"
+ ],
+ [
+  "2020 年至今",
+  "2020 onward"
+ ],
+ [
+  "現況",
+  "Status"
+ ],
+ [
+  "7 家醫院使用中",
+  "In use at 7 hospitals"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師",
+  "Product designer"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "ICD 是國際通用的疾病診斷分類。AI ICD 讀取 SOAP 病歷並建議代碼，醫師可直接點選。",
+  "ICD is the standard classification for diagnoses. AI ICD reads SOAP notes and suggests codes that physicians can select directly."
+ ],
+ [
+  "編碼更快更準，有助於避免申報錯誤與資源浪費。",
+  "Faster, more accurate coding helps prevent billing errors and wasted resources."
+ ],
+ [
+  "我主導 4 場以上易用性測試與 10 場以上使用者訪談，確認需求後，從資訊架構、互動設計一路做到驗收與回饋。",
+  "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then carried the work from information architecture and interaction design through acceptance testing and feedback."
+ ],
+ [
+  "讓醫師願意使用",
+  "Getting doctors to use it"
+ ],
+ [
+  "功能嵌在醫院系統內，需要多點一下才會開啟。",
+  "The feature sits inside the hospital system and needs an extra click."
+ ],
+ [
+  "在入口標示 AI 建議但尚未填入的診斷碼。",
+  "Highlighted missing AI-recommended diagnosis codes at the entry point."
+ ],
+ [
+  "AI 精準度超過 90% 的建議以閃爍提示。",
+  "Added a flashing reminder for suggestions with over 90% AI precision."
+ ],
+ [
+  "讓疾病分類人員願意使用",
+  "Getting coders to use it"
+ ],
+ [
+  "直接呈現新增診斷對申報金額的影響。",
+  "Showed up front how an added diagnosis affects the claim amount."
+ ],
+ [
+  "在住院系統以圖表呈現盈虧，並提供優化方式。",
+  "Charted gains and losses in the inpatient system and offered ways to optimize them."
+ ],
+ [
+  "畫面",
+  "Screens"
+ ],
+ [
+  "提示有 AI 建議的入口按鈕",
+  "Entry button that flags AI suggestions"
+ ],
+ [
+  "高精準度建議的醒目標示",
+  "High precision suggestions highlighted"
+ ],
+ [
+  "疾分人員端：對權重的影響",
+  "Coder view showing the effect on claim weight"
+ ],
+ [
+  "住院盈虧與調整選項",
+  "Inpatient gains and losses with options"
+ ],
+ [
+  "讓振興醫院的就診旅程更順暢",
+  "A smoother patient journey for Cheng Hsin Hospital"
+ ],
+ [
+  "行動應用",
+  "Mobile app"
+ ],
+ [
+  "每月活躍使用者",
+  "monthly active users"
+ ],
+ [
+  "專案類型",
+  "Project type"
+ ],
+ [
+  "行動應用",
+  "Mobile app"
+ ],
+ [
+  "期間",
+  "Timeline"
+ ],
+ [
+  "2021 年至今",
+  "2021 onward"
+ ],
+ [
+  "現況",
+  "Status"
+ ],
+ [
+  "1 家醫院使用中",
+  "In use at 1 hospital"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師",
+  "Product designer"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "改善就診旅程的 App：從選擇醫師、看診前記錄症狀，到預約慢性處方箋領藥。",
+  "An app that improves the patient journey, from choosing a doctor and recording symptoms before a visit to booking chronic prescription refills."
+ ],
+ [
+  "我設計第一版功能：掛號、AI 推薦掛號，以及語音與表單預問診。",
+  "I designed the first version: appointment booking, AI-recommended booking, and pre-visit intake by voice or form."
+ ],
+ [
+  "我建立設計系統，加快開發速度並維持產品一致性。",
+  "I built a design system to speed up development and keep the product consistent."
+ ],
+ [
+  "挑戰：病人不知道該掛哪一科",
+  "Challenge: patients don’t know which department to book"
+ ],
+ [
+  "盤點現有服務流程找出缺口。",
+  "Mapped the existing service to find the gap."
+ ],
+ [
+  "依部位與症狀推薦科別與醫師。",
+  "Recommended departments and physicians based on body part and symptoms."
+ ],
+ [
+  "讓病人看診前用語音回答，醫師能事先掌握病況。",
+  "Let patients answer by voice before the visit, so doctors understand their condition."
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "每月活躍使用者",
+  "monthly active users"
+ ],
+ [
+  "畫面",
+  "Screens"
+ ],
+ [
+  "掛號流程",
+  "Appointment booking flow"
+ ],
+ [
+  "語音預問診",
+  "Voice-based pre-visit intake"
+ ],
+ [
+  "不寫程式就能建立醫院規則",
+  "Hospital rules, built without code"
+ ],
+ [
+  "醫療 SaaS",
+  "Healthcare SaaS"
+ ],
+ [
+  "條已建立的規則",
+  "rules created"
+ ],
+ [
+  "專案類型",
+  "Project type"
+ ],
+ [
+  "期間",
+  "Timeline"
+ ],
+ [
+  "2022 年至今",
+  "2022 onward"
+ ],
+ [
+  "現況",
+  "Status"
+ ],
+ [
+  "內部使用",
+  "Internal use"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師",
+  "Product designer"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "健保審查與病人安全仰賴數百條規則。我設計一套工具，讓不會寫程式的人也能快速建立。",
+  "Insurance review and patient safety depend on hundreds of rules. I designed a tool that lets people without coding skills create them quickly."
+ ],
+ [
+  "公司內第一套無程式碼的規則建立方式，兼顧可讀性、易用性與易管理。",
+  "The first no-code method in-house, built to be readable, easy to use and easy to manage."
+ ],
+ [
+  "挑戰：涵蓋各種條件與結果",
+  "Challenge: cover every condition and result"
+ ],
+ [
+  "條件元件：if、else if 與 else。",
+  "Condition components: if, else if and else."
+ ],
+ [
+  "以 and／or 將單一條件組成複合條件。",
+  "Compound conditions built from single conditions with and / or."
+ ],
+ [
+  "數學函式，包含四捨五入等進位處理。",
+  "Math functions, including rounding."
+ ],
+ [
+  "以變數快速建立或修改相同條件。",
+  "Variables for quickly creating or editing identical conditions."
+ ],
+ [
+  "成果",
+  "Results"
+ ],
+ [
+  "條已建立的規則",
+  "rules created"
+ ],
+ [
+  "6.5 分鐘",
+  "6.5 min"
+ ],
+ [
+  "建立一條新規則",
+  "to create a new rule"
+ ],
+ [
+  "畫面",
+  "Screens"
+ ],
+ [
+  "建立 if、else if 與 else",
+  "Building if, else if and else"
+ ],
+ [
+  "and／or 複合條件",
+  "Compound conditions with and / or"
+ ],
+ [
+  "數學函式",
+  "Math functions"
+ ],
+ [
+  "變數",
+  "Variables"
+ ],
+ [
+  "用手機管理互動顯示器",
+  "Managing interactive displays from a phone"
+ ],
+ [
+  "行動應用",
+  "Mobile app"
+ ],
+ [
+  "專案類型",
+  "Project type"
+ ],
+ [
+  "行動應用",
+  "Mobile app"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "遠端管理互動式觸控顯示器（IFP）的行動 App，可控制內容、設定與顯示功能。",
+  "A mobile app that manages interactive flat panels (IFPs) remotely, controlling content, settings and display functions."
+ ],
+ [
+  "介面適應不同手機尺寸，以任務導向設計簡化操作流程。",
+  "The interface adapts to different phone sizes and follows a task-oriented design to streamline workflows."
+ ],
+ [
+  "一個後台管理所有辦公設備",
+  "One console for office devices"
+ ],
+ [
+  "企業 SaaS",
+  "Enterprise SaaS"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "管理辦公室設備的管理後台。",
+  "An admin console for managing office devices."
+ ],
+ [
+  "完整案例整理中。",
+  "The full case study is coming soon."
+ ],
+ [
+  "案例整理中",
+  "Case study coming soon"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "案例整理中。",
+  "Case study coming soon."
+ ],
+ [
+  "電子標籤管理與推播",
+  "Managing and updating electronic tags"
+ ],
+ [
+  "IoT 管理後台",
+  "IoT back office"
+ ],
+ [
+  "專案概述",
+  "Overview"
+ ],
+ [
+  "管理電子標籤裝置並推播內容的管理後台。",
+  "A back office for managing electronic tag devices and pushing content to them."
+ ],
+ [
+  "完整案例整理中。",
+  "The full case study is coming soon."
+ ]
+]
