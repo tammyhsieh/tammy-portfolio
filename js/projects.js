@@ -92,6 +92,13 @@ window.PROJECTS = [
               "zh": "干擾減少",
               "en": "fewer interruptions"
             }
+          },
+          {
+            "number": "152",
+            "label": {
+              "zh": "每月活躍使用者",
+              "en": "monthly active users"
+            }
           }
         ]
       },
@@ -108,6 +115,19 @@ window.PROJECTS = [
           {
             "zh": "54 項功能中我負責 18 項，包含個人化設定等全平台優化，以及最複雜的兩個模組：處方與化療。",
             "en": "I own 18 of 54 functions, including platform-wide improvements such as personal preferences and two of the most complex modules, Prescription and Chemotherapy."
+          },
+          {
+            "zh": "除了門診系統，平台也包含稽核規則、表單建置與除錯等資訊人員工具。",
+            "en": "Beyond the outpatient system, the platform includes IT tools for audit rules, form building and debugging."
+          }
+        ],
+        "images": [
+          {
+            "src": "img/pf_map.jpg",
+            "caption": {
+              "zh": "功能地圖：深色為我負責的功能",
+              "en": "Functional map: the features I own are highlighted"
+            }
           }
         ]
       },
@@ -153,6 +173,32 @@ window.PROJECTS = [
             "zh": "每個決策都要兼顧四個目標：操作更簡單、效率更高、病人安全與健保審查。",
             "en": "Every decision balances four goals: simpler operation, higher efficiency, patient safety and insurance claim review."
           }
+        ],
+        "groups": [
+          {
+            "title": {
+              "zh": "設計原則",
+              "en": "Design principles"
+            },
+            "list": [
+              {
+                "zh": "好用、點擊少、操作時間短：自動帶入、記憶使用習慣、快速鍵。",
+                "en": "Usable, with minimal clicks and time: auto-fill, remembered habits and hotkeys."
+              },
+              {
+                "zh": "操作與視覺一致：定期對齊並維護設計系統。",
+                "en": "Consistent behavior and visuals, kept aligned through regular syncs and the design system."
+              },
+              {
+                "zh": "跨科別、跨院適用：透過競品分析了解差異，以模組化降低客製需求。",
+                "en": "Works across specialties and hospitals: competitor analysis and modular features reduce customization."
+              },
+              {
+                "zh": "防錯、避免提醒疲勞：依嚴重程度決定阻擋或提示，並給出清楚解法。",
+                "en": "Prevent errors without alert fatigue: block or warn by severity, and explain how to fix."
+              }
+            ]
+          }
         ]
       },
       {
@@ -170,6 +216,59 @@ window.PROJECTS = [
               {
                 "zh": "將錯誤分類（全域、單一項目、提醒、警告、自動轉換），各自定義呈現與互動方式。",
                 "en": "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction pattern."
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "使用者研究",
+              "en": "User research"
+            },
+            "list": [
+              {
+                "zh": "訪談醫師、護理師、資訊人員、調劑師與藥師，了解專業知識與痛點。",
+                "en": "Interviewed physicians, nurses, IT staff, dispensers and pharmacists to learn their domain and pain points."
+              },
+              {
+                "zh": "實地跟診，觀察醫師與護理師的看診流程。",
+                "en": "Shadowed consultations to observe how doctors and nurses work."
+              },
+              {
+                "zh": "以卡片分類整理上方導覽列的功能並重新命名，讓使用者更容易找到。",
+                "en": "Used card sorting to regroup and rename top navigation functions so they are easier to find."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/pf_cards.jpg",
+                "caption": {
+                  "zh": "導覽列功能的卡片分類",
+                  "en": "Card sorting for the top navigation"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "設計工作坊",
+              "en": "Design workshops"
+            },
+            "text": [
+              {
+                "zh": "協助舉辦醫師、護理師與資訊人員的探索與發想工作坊，確認完整使用者旅程、功能優化的優先順序、需要個人化的功能，以及四大模組的版面配置。",
+                "en": "Helped run discovery and ideation workshops with physicians, nurses and IT staff to map the full user journey, set optimization priorities, confirm what needs personalization and arrange the four main modules."
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "對比不足的排查",
+              "en": "Diagnosing low contrast"
+            },
+            "text": [
+              {
+                "zh": "先列出可能原因：環境太亮、色彩對比不足、硬體老舊、相容性問題；逐一排除後，確認是對比不足與硬體老舊。",
+                "en": "Listed possible causes (bright rooms, weak color contrast, old hardware, adaptability), ruled them out one by one, and confirmed weak contrast and old hardware."
               }
             ]
           }
@@ -220,6 +319,59 @@ window.PROJECTS = [
                   "zh": "檢核基礎色並調整整體對比",
                   "en": "Checking base colors and adjusting overall contrast"
                 }
+              },
+              {
+                "src": "img/pf_contrast_ba.jpg",
+                "caption": {
+                  "zh": "對比調整前後",
+                  "en": "Contrast before and after"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "個人偏好差異大",
+              "en": "Preferences vary widely"
+            },
+            "list": [
+              {
+                "zh": "設定項目太多會提高門檻，因此改用自動記憶，使用者不必額外操作。",
+                "en": "Too many settings raise the barrier, so the system remembers choices automatically."
+              },
+              {
+                "zh": "依科別個人化顯示常用功能。",
+                "en": "Shows frequently used functions, personalized by department."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/pf_prefs.jpg",
+                "caption": {
+                  "zh": "記憶前次選項與常用按鈕設定",
+                  "en": "Remembered options and favorite buttons"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "實體教育訓練成本高",
+              "en": "In-person training is costly"
+            },
+            "text": [
+              {
+                "zh": "從了解學習習慣、架設教學網站、撰寫教材到數據分析；導入 Microsoft Clarity 追蹤停留時間、捲動比例與點擊熱區。此專案獲 2021 年 5 月 AICS AEEA Quality Wizard 獎。",
+                "en": "From studying learning habits to building a tutorial site, writing lessons and analyzing data, using Microsoft Clarity for dwell time, scroll depth and click heatmaps. The project won the May 2021 AICS AEEA Quality Wizard award."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/pf_training.jpg",
+                "caption": {
+                  "zh": "xHIS 教學網站",
+                  "en": "The xHIS tutorial website"
+                }
               }
             ]
           }
@@ -237,6 +389,13 @@ window.PROJECTS = [
               "zh": "干擾減少",
               "en": "fewer interruptions"
             }
+          },
+          {
+            "number": "152",
+            "label": {
+              "zh": "每月活躍使用者",
+              "en": "monthly active users"
+            }
           }
         ]
       },
@@ -250,6 +409,212 @@ window.PROJECTS = [
           {
             "zh": "如果重做，會改什麼？學到什麼？",
             "en": "What would you change next time? What did you learn?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemo",
+    "name": "xHIS Chemotherapy",
+    "headline": {
+      "zh": "醫院系統裡更安全的化療開立",
+      "en": "Safer chemotherapy prescribing in the HIS"
+    },
+    "tag": {
+      "zh": "醫療 SaaS",
+      "en": "Healthcare SaaS"
+    },
+    "color": "#3b46f1",
+    "cover": "img/pf_chemo_cover.jpg",
+    "stat": {
+      "number": "3",
+      "label": {
+        "zh": "個步驟，快速編輯省下",
+        "en": "steps saved on quick edits"
+      }
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "專案類型",
+          "en": "Project type"
+        },
+        "value": {
+          "zh": "SaaS 模組",
+          "en": "SaaS module"
+        }
+      },
+      {
+        "label": {
+          "zh": "產品",
+          "en": "Product"
+        },
+        "value": {
+          "zh": "xHIS",
+          "en": "xHIS"
+        }
+      },
+      {
+        "label": {
+          "zh": "使用者",
+          "en": "Users"
+        },
+        "value": {
+          "zh": "醫師、護理師、調劑師",
+          "en": "Doctors, nurses, dispensers"
+        }
+      },
+      {
+        "label": {
+          "zh": "我的角色",
+          "en": "My role"
+        },
+        "value": {
+          "zh": "產品設計師",
+          "en": "Product designer"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "zh": "摘要",
+          "en": "Summary"
+        },
+        "text": [
+          {
+            "zh": "重新設計醫院系統內的抗癌藥物開立流程，減少操作步驟並預防錯誤。",
+            "en": "Redesigned anti-cancer drug prescribing inside the hospital system to cut steps and prevent errors."
+          }
+        ],
+        "stats": [
+          {
+            "number": "3",
+            "label": {
+              "zh": "個步驟，快速編輯捷徑省下",
+              "en": "steps saved by edit shortcuts"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "背景與角色",
+          "en": "Context and role"
+        },
+        "text": [
+          {
+            "zh": "化療是 xHIS 中最複雜的模組之一，涵蓋口服與針劑抗癌藥物、治療計畫、副作用評估與腫瘤治療反應。",
+            "en": "Chemotherapy is one of the most complex xHIS modules, covering oral and injectable anti-cancer drugs, treatment plans, side effect assessment and tumor response."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "問題",
+          "en": "Problem"
+        },
+        "text": [
+          {
+            "zh": "訪談護理師、調劑師、放射科與血液腫瘤科醫師，將痛點分組並整理出機會點。",
+            "en": "Interviewed nurses, dispensers, radiologists and hematologist-oncologists, then grouped pain points into opportunities."
+          }
+        ],
+        "images": [
+          {
+            "src": "img/pf_chemo_pains.jpg",
+            "caption": {
+              "zh": "痛點分組與機會點",
+              "en": "Pain point groups and opportunities"
+            }
+          },
+          {
+            "src": "img/pf_chemo_journey.jpg",
+            "caption": {
+              "zh": "從診斷到後續追蹤的使用者旅程",
+              "en": "User journey from diagnosis to follow-up"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "過程與取捨",
+          "en": "Process and trade-offs"
+        },
+        "text": [
+          {
+            "zh": "以使用者影響與開發成本矩陣排定優先順序，協助規劃資源與時程。",
+            "en": "Prioritized with a user impact and development effort matrix to plan resources and timelines."
+          }
+        ],
+        "images": [
+          {
+            "src": "img/pf_chemo_matrix.jpg",
+            "caption": {
+              "zh": "影響力與開發成本矩陣",
+              "en": "Impact and effort matrix"
+            }
+          },
+          {
+            "src": "img/pf_chemo_flow.jpg",
+            "caption": {
+              "zh": "針劑抗癌藥物開立流程，含阻擋流程",
+              "en": "Injectable prescribing flow, including blocked paths"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "解法",
+          "en": "Solution"
+        },
+        "groups": [
+          {
+            "title": {
+              "zh": "減少阻礙、加快流程",
+              "en": "Less friction, faster work"
+            },
+            "images": [
+              {
+                "src": "img/pf_chemo_inline.jpg",
+                "caption": {
+                  "zh": "「inline error」提示錯誤但不阻擋操作",
+                  "en": "Inline errors warn without blocking work"
+                }
+              },
+              {
+                "src": "img/pf_chemo_shortcut.jpg",
+                "caption": {
+                  "zh": "右鍵捷徑快速編輯，省下 3 個步驟",
+                  "en": "A shortcut for quick editing saves 3 steps"
+                }
+              },
+              {
+                "src": "img/pf_chemo_search.jpg",
+                "caption": {
+                  "zh": "預設停在常用分頁，搜尋更順",
+                  "en": "Common tab focused by default for faster search"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "預防錯誤",
+              "en": "Preventing errors"
+            },
+            "images": [
+              {
+                "src": "img/pf_chemo_tabs.jpg",
+                "caption": {
+                  "zh": "分頁提示有內容，避免遺漏",
+                  "en": "A dot marks tabs with content so nothing is missed"
+                }
+              }
+            ]
           }
         ]
       }
@@ -333,6 +698,20 @@ window.PROJECTS = [
               "zh": "家醫院使用中",
               "en": "hospitals using it"
             }
+          },
+          {
+            "number": "95%",
+            "label": {
+              "zh": "使用者滿意度（MSAT）",
+              "en": "user satisfaction (MSAT)"
+            }
+          },
+          {
+            "number": "653",
+            "label": {
+              "zh": "位使用者",
+              "en": "users"
+            }
           }
         ]
       },
@@ -349,6 +728,10 @@ window.PROJECTS = [
           {
             "zh": "編碼更快更準，有助於避免申報錯誤與資源浪費。",
             "en": "Faster, more accurate coding helps prevent billing errors and wasted resources."
+          },
+          {
+            "zh": "上線獲得正面回饋後，隨業務功能快速擴充，版面結構與操作流程的問題逐漸浮現，因此在開發新功能的同時迭代使用體驗。",
+            "en": "After a well-received launch, rapid feature growth exposed layout and flow problems, so we improved the experience while building new features."
           }
         ]
       },
@@ -369,6 +752,37 @@ window.PROJECTS = [
                 "en": "The feature sits inside the hospital system and needs an extra click."
               }
             ]
+          },
+          {
+            "title": {
+              "zh": "兩類使用者",
+              "en": "Two user groups"
+            },
+            "list": [
+              {
+                "zh": "門診與住院醫師：診斷碼數量多又改版（ICD-9 到 ICD-10），需要快速輸入正確代碼。",
+                "en": "Inpatient and outpatient physicians: with so many codes and the ICD-9 to ICD-10 revision, they need to enter the right one fast."
+              },
+              {
+                "zh": "疾病分類人員：需逐份審閱病歷，快速確認代碼是否合適、是否需要替換。",
+                "en": "Coding specialists: they review every record and need to verify codes and replace unsuitable ones quickly."
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "看診旅程中的痛點",
+              "en": "Pain points in the consultation journey"
+            },
+            "images": [
+              {
+                "src": "img/pf_icd_journey.jpg",
+                "caption": {
+                  "zh": "醫師看診使用者旅程",
+                  "en": "Physician consultation journey"
+                }
+              }
+            ]
           }
         ]
       },
@@ -377,11 +791,30 @@ window.PROJECTS = [
           "zh": "限制",
           "en": "Constraints"
         },
-        "draft": true,
-        "text": [
+        "groups": [
           {
-            "zh": "有哪些法規、健保審查、舊系統或時程限制？",
-            "en": "What limits did regulation, insurance review, legacy systems or schedule set?"
+            "title": {
+              "zh": "設計原則",
+              "en": "Design principles"
+            },
+            "list": [
+              {
+                "zh": "點擊最少：依 F 型瀏覽動線排版，單一頁面完成閱讀病歷與選碼。",
+                "en": "Minimal clicks: an F-pattern layout lets doctors read the record and pick codes on one page."
+              },
+              {
+                "zh": "病歷好編輯：放大區塊，清楚區分 SOAP 各段落。",
+                "en": "Comfortable record editing: larger blocks with clearly separated SOAP sections."
+              },
+              {
+                "zh": "支援查碼：ICD-9 直接轉 ICD-10，不熟的疾病可用症狀搜尋。",
+                "en": "Help with lookup: direct ICD-9 to ICD-10 conversion, and search by symptom for unfamiliar diseases."
+              },
+              {
+                "zh": "提供足夠判斷資訊：顯示推薦百分比與來源。",
+                "en": "Enough information to decide: show each recommendation’s percentage and source."
+              }
+            ]
           }
         ]
       },
@@ -394,6 +827,36 @@ window.PROJECTS = [
           {
             "zh": "我主導 4 場以上易用性測試與 10 場以上使用者訪談，確認需求後，從資訊架構、互動設計一路做到驗收與回饋。",
             "en": "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then carried the work from information architecture and interaction design through acceptance testing and feedback."
+          }
+        ],
+        "groups": [
+          {
+            "title": {
+              "zh": "易用性測試洞察",
+              "en": "Usability test insights"
+            },
+            "list": [
+              {
+                "zh": "ICD 描述長且相似代碼差異小：用不同顏色標示部位、側別等差異。",
+                "en": "Similar codes have long, near-identical descriptions: color the differences, such as side or extent."
+              },
+              {
+                "zh": "推薦的代碼有時需要選上一層：讓使用者可返回上層選取。",
+                "en": "Sometimes the parent code is the right one: let users step up a level."
+              },
+              {
+                "zh": "手術方式需要關鍵字搜尋，不能只依國際標準描述。",
+                "en": "Procedures need keyword search, not only the international standard descriptions."
+              },
+              {
+                "zh": "選碼前就呈現 RW（相對權重）變化。",
+                "en": "Show the change in relative weight (RW) before a code is added."
+              },
+              {
+                "zh": "加入原 DRG 與目前 DRG 的比較，由使用者決定是否修改。",
+                "en": "Compare original and current DRG so users decide whether to change."
+              }
+            ]
           }
         ]
       },
@@ -466,6 +929,36 @@ window.PROJECTS = [
                 }
               }
             ]
+          },
+          {
+            "title": {
+              "zh": "比對申報金額太花時間",
+              "en": "Comparing claim amounts takes too long"
+            },
+            "images": [
+              {
+                "src": "img/pf_icd_claim.jpg",
+                "caption": {
+                  "zh": "多組 DRG 損益比較、最佳化標示與 RW 預覽",
+                  "en": "DRG gain and loss comparison, optimized option and RW preview"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "降低選碼錯誤",
+              "en": "Reducing coding errors"
+            },
+            "images": [
+              {
+                "src": "img/pf_icd_codes.jpg",
+                "caption": {
+                  "zh": "側別以顏色區分，並可返回上一層代碼",
+                  "en": "Side shown in color, with a step back to the parent code"
+                }
+              }
+            ]
           }
         ]
       },
@@ -480,6 +973,20 @@ window.PROJECTS = [
             "label": {
               "zh": "家醫院使用中",
               "en": "hospitals using it"
+            }
+          },
+          {
+            "number": "95%",
+            "label": {
+              "zh": "使用者滿意度（MSAT）",
+              "en": "user satisfaction (MSAT)"
+            }
+          },
+          {
+            "number": "653",
+            "label": {
+              "zh": "位使用者",
+              "en": "users"
             }
           }
         ]
@@ -653,6 +1160,56 @@ window.PROJECTS = [
               "en": "Voice-based pre-visit intake"
             }
           }
+        ],
+        "groups": [
+          {
+            "title": {
+              "zh": "科別推薦",
+              "en": "Department recommendation"
+            },
+            "images": [
+              {
+                "src": "img/pf_crm_dept.jpg",
+                "caption": {
+                  "zh": "點選部位與症狀，AI 推薦合適醫師",
+                  "en": "Pick a body part and symptoms; AI suggests a doctor"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "看診前問診",
+              "en": "Pre-visit questions"
+            },
+            "list": [
+              {
+                "zh": "先分流初診與複診。",
+                "en": "Separate first-time and returning patients."
+              },
+              {
+                "zh": "以選項取代開放式問題，找出主要問題。",
+                "en": "Replace open questions with choices to find the main issue."
+              },
+              {
+                "zh": "補充病史加快問診。",
+                "en": "Collect history to speed up the consultation."
+              },
+              {
+                "zh": "最後保留自由描述，幫助醫師判斷。",
+                "en": "End with free text so doctors get the full picture."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/pf_crm_notes.jpg",
+                "caption": {
+                  "zh": "乳房外科的看診前問診流程",
+                  "en": "Pre-visit flow for breast surgery"
+                }
+              }
+            ]
+          }
         ]
       },
       {
@@ -805,11 +1362,21 @@ window.PROJECTS = [
           "zh": "過程與取捨",
           "en": "Process and trade-offs"
         },
-        "draft": true,
-        "text": [
+        "groups": [
           {
-            "zh": "考慮過哪些方案？淘汰了什麼、為什麼？可放流程圖或狀態表。",
-            "en": "Which options did you consider? What did you drop, and why? Add a flow or state table."
+            "title": {
+              "zh": "與舊版比較",
+              "en": "Compared with the old version"
+            },
+            "images": [
+              {
+                "src": "img/pf_rule_ba.jpg",
+                "caption": {
+                  "zh": "舊版節點圖與新版條件句",
+                  "en": "The old node graph and the new if/else sentences"
+                }
+              }
+            ]
           }
         ]
       },
@@ -872,6 +1439,50 @@ window.PROJECTS = [
                 }
               }
             ]
+          },
+          {
+            "title": {
+              "zh": "易用與易讀",
+              "en": "Ease of use and readability"
+            },
+            "images": [
+              {
+                "src": "img/pf_rule_math.jpg",
+                "caption": {
+                  "zh": "直接輸入 + - * / 運算",
+                  "en": "Type + - * / directly"
+                }
+              },
+              {
+                "src": "img/pf_rule_lines.jpg",
+                "caption": {
+                  "zh": "以輔助線與輔助文字幫助閱讀",
+                  "en": "Guide lines and helper text aid reading"
+                }
+              },
+              {
+                "src": "img/pf_rule_test.jpg",
+                "caption": {
+                  "zh": "測試路徑標示走過的區域與停止位置",
+                  "en": "Test path shows what ran and where it stopped"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "提升效率與防錯",
+              "en": "Efficiency and error prevention"
+            },
+            "images": [
+              {
+                "src": "img/pf_rule_var.jpg",
+                "caption": {
+                  "zh": "直接建立變數，刪除前標示影響範圍",
+                  "en": "Create variables in place; see the affected area before deleting"
+                }
+              }
+            ]
           }
         ]
       },
@@ -897,6 +1508,42 @@ window.PROJECTS = [
               "zh": "建立一條新規則",
               "en": "to create a new rule"
             }
+          },
+          {
+            "number": "+43%",
+            "label": {
+              "zh": "任務完成率",
+              "en": "completion rate"
+            }
+          },
+          {
+            "number": "−1:32",
+            "label": {
+              "zh": "操作時間（分:秒）",
+              "en": "operating time (min:sec)"
+            }
+          }
+        ],
+        "groups": [
+          {
+            "title": {
+              "zh": "使用者回饋",
+              "en": "What users said"
+            },
+            "list": [
+              {
+                "zh": "「熟悉之後應該很方便。」",
+                "en": "“Once you are familiar with it, it should be quite convenient.”"
+              },
+              {
+                "zh": "「這個版本蠻好用的。」",
+                "en": "“This version is quite easy to use.”"
+              },
+              {
+                "zh": "「一般使用者的體驗更好。」",
+                "en": "“A better experience for general users.”"
+              }
+            ]
           }
         ]
       },
@@ -935,8 +1582,18 @@ window.PROJECTS = [
           "en": "Project type"
         },
         "value": {
-          "zh": "行動應用",
-          "en": "Mobile app"
+          "zh": "網頁與行動應用",
+          "en": "Web and mobile app"
+        }
+      },
+      {
+        "label": {
+          "zh": "我的角色",
+          "en": "My role"
+        },
+        "value": {
+          "zh": "產品設計師",
+          "en": "Product designer"
         }
       }
     ],
@@ -950,6 +1607,22 @@ window.PROJECTS = [
           {
             "zh": "用手機遠端管理互動顯示器的 App。",
             "en": "A mobile app for managing interactive displays remotely."
+          },
+          {
+            "zh": "自動化觸發讓更新作業從 30 分鐘縮短為幾分鐘。",
+            "en": "Automated triggers cut update tasks from 30 minutes to a few minutes."
+          }
+        ],
+        "stats": [
+          {
+            "number": {
+              "zh": "30 分鐘",
+              "en": "30 min"
+            },
+            "label": {
+              "zh": "原本的更新作業時間，現在只需幾分鐘",
+              "en": "per update before; now a few minutes"
+            }
           }
         ]
       },
@@ -962,6 +1635,20 @@ window.PROJECTS = [
           {
             "zh": "遠端管理互動式觸控顯示器（IFP）的行動 App，可控制內容、設定與顯示功能。",
             "en": "A mobile app that manages interactive flat panels (IFPs) remotely, controlling content, settings and display functions."
+          },
+          {
+            "zh": "ViewSonic Manager 是為教育環境設計的雲端管理平台，讓資訊團隊遠端控制與管理互動顯示器。目標使用者為學校資訊管理員、區域資訊主管與教師。",
+            "en": "ViewSonic Manager is a cloud platform for education that lets IT teams control and manage interactive flat panels remotely. Users are school IT administrators, regional IT managers and teachers."
+          }
+        ],
+        "list": [
+          {
+            "zh": "研究：透過訪談與觀察，把痛點轉化為需求與機會；主持共創工作坊促進跨部門對齊。",
+            "en": "Research: turned pain points into needs and opportunities through interviews and observation, and facilitated co-creation workshops to align teams."
+          },
+          {
+            "zh": "設計：行動版、任務清單（Job Playlist）自動化功能與廣播流程。",
+            "en": "Design: the mobile version, the Job Playlist automation and the broadcast flow."
           }
         ]
       },
@@ -970,11 +1657,38 @@ window.PROJECTS = [
           "zh": "問題",
           "en": "Problem"
         },
-        "draft": true,
-        "text": [
+        "list": [
           {
-            "zh": "使用者卡在哪裡？附上訪談發現或舊畫面。",
-            "en": "Where did users get stuck? Add interview findings or old screens."
+            "zh": "缺乏任務導向的流程，效率低。",
+            "en": "No task-oriented workflows, so work is slow."
+          },
+          {
+            "zh": "無法立即向所有教室發送緊急通知。",
+            "en": "No way to send emergency notices to every classroom at once."
+          },
+          {
+            "zh": "資訊人力有限，需要更多自動化來減少人為錯誤。",
+            "en": "Small IT teams need automation to cut manual errors."
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh": "過程與取捨",
+          "en": "Process and trade-offs"
+        },
+        "list": [
+          {
+            "zh": "分析常用功能的使用流程。",
+            "en": "Analyzed the user flow of each frequently used feature."
+          },
+          {
+            "zh": "擷取 Power BI 數據了解功能使用狀況。",
+            "en": "Pulled Power BI data to see how features were used."
+          },
+          {
+            "zh": "依使用頻率與操作步驟，找出最需要優化的功能。",
+            "en": "Ranked features by usage and number of steps to find what to improve first."
           }
         ]
       },
@@ -988,6 +1702,61 @@ window.PROJECTS = [
             "zh": "介面適應不同手機尺寸，以任務導向設計簡化操作流程。",
             "en": "The interface adapts to different phone sizes and follows a task-oriented design to streamline workflows."
           }
+        ],
+        "groups": [
+          {
+            "title": {
+              "zh": "流程效率低",
+              "en": "Inefficient workflows"
+            },
+            "text": [
+              {
+                "zh": "簡化廣播步驟、加入預覽、避免流程中斷，並讓設定一目了然。",
+                "en": "Streamlined broadcasting, added a preview, removed interruptions and made settings visible."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/pf_mgr_broadcast.jpg",
+                "caption": {
+                  "zh": "廣播功能改版前後",
+                  "en": "Broadcast before and after"
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "zh": "缺少情境化設計",
+              "en": "Design ignored the context of use"
+            },
+            "list": [
+              {
+                "zh": "手機情境：一個畫面看完所有狀態，掃描找裝置、查看今日排程、一鍵關機。",
+                "en": "On mobile: all statuses on one screen, device scanning, today’s schedule and one-tap power off."
+              },
+              {
+                "zh": "排除問題情境：清楚辨識裝置狀態，直接提供重啟與更新等動作。",
+                "en": "When troubleshooting: clear device status with restart and update actions in place."
+              }
+            ],
+            "images": [
+              {
+                "src": "img/pf_mgr_home.jpg",
+                "caption": {
+                  "zh": "手機首頁改版前後",
+                  "en": "Mobile home before and after"
+                }
+              },
+              {
+                "src": "img/pf_mgr_device.jpg",
+                "caption": {
+                  "zh": "改版後的裝置資訊頁",
+                  "en": "Redesigned device page"
+                }
+              }
+            ]
+          }
         ]
       },
       {
@@ -995,11 +1764,16 @@ window.PROJECTS = [
           "zh": "成果",
           "en": "Results"
         },
-        "draft": true,
-        "text": [
+        "stats": [
           {
-            "zh": "數字怎麼量的？使用者回饋了什麼？",
-            "en": "How were the results measured? What did users say?"
+            "number": {
+              "zh": "30 分鐘",
+              "en": "30 min"
+            },
+            "label": {
+              "zh": "原本的更新作業時間，現在只需幾分鐘",
+              "en": "per update before; now a few minutes"
+            }
           }
         ]
       }

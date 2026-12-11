@@ -628,6 +628,10 @@
   "fewer interruptions"
  ],
  [
+  "每月活躍使用者",
+  "monthly active users"
+ ],
+ [
   "背景與角色",
   "Context and role"
  ],
@@ -638,6 +642,14 @@
  [
   "54 項功能中我負責 18 項，包含個人化設定等全平台優化，以及最複雜的兩個模組：處方與化療。",
   "I own 18 of 54 functions, including platform-wide improvements such as personal preferences and two of the most complex modules, Prescription and Chemotherapy."
+ ],
+ [
+  "除了門診系統，平台也包含稽核規則、表單建置與除錯等資訊人員工具。",
+  "Beyond the outpatient system, the platform includes IT tools for audit rules, form building and debugging."
+ ],
+ [
+  "功能地圖：深色為我負責的功能",
+  "Functional map: the features I own are highlighted"
  ],
  [
   "問題",
@@ -668,6 +680,26 @@
   "Every decision balances four goals: simpler operation, higher efficiency, patient safety and insurance claim review."
  ],
  [
+  "設計原則",
+  "Design principles"
+ ],
+ [
+  "好用、點擊少、操作時間短：自動帶入、記憶使用習慣、快速鍵。",
+  "Usable, with minimal clicks and time: auto-fill, remembered habits and hotkeys."
+ ],
+ [
+  "操作與視覺一致：定期對齊並維護設計系統。",
+  "Consistent behavior and visuals, kept aligned through regular syncs and the design system."
+ ],
+ [
+  "跨科別、跨院適用：透過競品分析了解差異，以模組化降低客製需求。",
+  "Works across specialties and hospitals: competitor analysis and modular features reduce customization."
+ ],
+ [
+  "防錯、避免提醒疲勞：依嚴重程度決定阻擋或提示，並給出清楚解法。",
+  "Prevent errors without alert fatigue: block or warn by severity, and explain how to fix."
+ ],
+ [
   "過程與取捨",
   "Process and trade-offs"
  ],
@@ -678,6 +710,42 @@
  [
   "將錯誤分類（全域、單一項目、提醒、警告、自動轉換），各自定義呈現與互動方式。",
   "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction pattern."
+ ],
+ [
+  "使用者研究",
+  "User research"
+ ],
+ [
+  "訪談醫師、護理師、資訊人員、調劑師與藥師，了解專業知識與痛點。",
+  "Interviewed physicians, nurses, IT staff, dispensers and pharmacists to learn their domain and pain points."
+ ],
+ [
+  "實地跟診，觀察醫師與護理師的看診流程。",
+  "Shadowed consultations to observe how doctors and nurses work."
+ ],
+ [
+  "以卡片分類整理上方導覽列的功能並重新命名，讓使用者更容易找到。",
+  "Used card sorting to regroup and rename top navigation functions so they are easier to find."
+ ],
+ [
+  "導覽列功能的卡片分類",
+  "Card sorting for the top navigation"
+ ],
+ [
+  "設計工作坊",
+  "Design workshops"
+ ],
+ [
+  "協助舉辦醫師、護理師與資訊人員的探索與發想工作坊，確認完整使用者旅程、功能優化的優先順序、需要個人化的功能，以及四大模組的版面配置。",
+  "Helped run discovery and ideation workshops with physicians, nurses and IT staff to map the full user journey, set optimization priorities, confirm what needs personalization and arrange the four main modules."
+ ],
+ [
+  "對比不足的排查",
+  "Diagnosing low contrast"
+ ],
+ [
+  "先列出可能原因：環境太亮、色彩對比不足、硬體老舊、相容性問題；逐一排除後，確認是對比不足與硬體老舊。",
+  "Listed possible causes (bright rooms, weak color contrast, old hardware, adaptability), ruled them out one by one, and confirmed weak contrast and old hardware."
  ],
  [
   "解法",
@@ -708,6 +776,38 @@
   "Checking base colors and adjusting overall contrast"
  ],
  [
+  "對比調整前後",
+  "Contrast before and after"
+ ],
+ [
+  "個人偏好差異大",
+  "Preferences vary widely"
+ ],
+ [
+  "設定項目太多會提高門檻，因此改用自動記憶，使用者不必額外操作。",
+  "Too many settings raise the barrier, so the system remembers choices automatically."
+ ],
+ [
+  "依科別個人化顯示常用功能。",
+  "Shows frequently used functions, personalized by department."
+ ],
+ [
+  "記憶前次選項與常用按鈕設定",
+  "Remembered options and favorite buttons"
+ ],
+ [
+  "實體教育訓練成本高",
+  "In-person training is costly"
+ ],
+ [
+  "從了解學習習慣、架設教學網站、撰寫教材到數據分析；導入 Microsoft Clarity 追蹤停留時間、捲動比例與點擊熱區。此專案獲 2021 年 5 月 AICS AEEA Quality Wizard 獎。",
+  "From studying learning habits to building a tutorial site, writing lessons and analyzing data, using Microsoft Clarity for dwell time, scroll depth and click heatmaps. The project won the May 2021 AICS AEEA Quality Wizard award."
+ ],
+ [
+  "xHIS 教學網站",
+  "The xHIS tutorial website"
+ ],
+ [
   "成果",
   "Results"
  ],
@@ -716,12 +816,140 @@
   "fewer interruptions"
  ],
  [
+  "每月活躍使用者",
+  "monthly active users"
+ ],
+ [
   "回顧",
   "Reflection"
  ],
  [
   "如果重做，會改什麼？學到什麼？",
   "What would you change next time? What did you learn?"
+ ],
+ [
+  "醫院系統裡更安全的化療開立",
+  "Safer chemotherapy prescribing in the HIS"
+ ],
+ [
+  "醫療 SaaS",
+  "Healthcare SaaS"
+ ],
+ [
+  "個步驟，快速編輯省下",
+  "steps saved on quick edits"
+ ],
+ [
+  "專案類型",
+  "Project type"
+ ],
+ [
+  "SaaS 模組",
+  "SaaS module"
+ ],
+ [
+  "產品",
+  "Product"
+ ],
+ [
+  "xHIS",
+  "xHIS"
+ ],
+ [
+  "使用者",
+  "Users"
+ ],
+ [
+  "醫師、護理師、調劑師",
+  "Doctors, nurses, dispensers"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師",
+  "Product designer"
+ ],
+ [
+  "摘要",
+  "Summary"
+ ],
+ [
+  "重新設計醫院系統內的抗癌藥物開立流程，減少操作步驟並預防錯誤。",
+  "Redesigned anti-cancer drug prescribing inside the hospital system to cut steps and prevent errors."
+ ],
+ [
+  "個步驟，快速編輯捷徑省下",
+  "steps saved by edit shortcuts"
+ ],
+ [
+  "背景與角色",
+  "Context and role"
+ ],
+ [
+  "化療是 xHIS 中最複雜的模組之一，涵蓋口服與針劑抗癌藥物、治療計畫、副作用評估與腫瘤治療反應。",
+  "Chemotherapy is one of the most complex xHIS modules, covering oral and injectable anti-cancer drugs, treatment plans, side effect assessment and tumor response."
+ ],
+ [
+  "問題",
+  "Problem"
+ ],
+ [
+  "訪談護理師、調劑師、放射科與血液腫瘤科醫師，將痛點分組並整理出機會點。",
+  "Interviewed nurses, dispensers, radiologists and hematologist-oncologists, then grouped pain points into opportunities."
+ ],
+ [
+  "痛點分組與機會點",
+  "Pain point groups and opportunities"
+ ],
+ [
+  "從診斷到後續追蹤的使用者旅程",
+  "User journey from diagnosis to follow-up"
+ ],
+ [
+  "過程與取捨",
+  "Process and trade-offs"
+ ],
+ [
+  "以使用者影響與開發成本矩陣排定優先順序，協助規劃資源與時程。",
+  "Prioritized with a user impact and development effort matrix to plan resources and timelines."
+ ],
+ [
+  "影響力與開發成本矩陣",
+  "Impact and effort matrix"
+ ],
+ [
+  "針劑抗癌藥物開立流程，含阻擋流程",
+  "Injectable prescribing flow, including blocked paths"
+ ],
+ [
+  "解法",
+  "Solution"
+ ],
+ [
+  "減少阻礙、加快流程",
+  "Less friction, faster work"
+ ],
+ [
+  "「inline error」提示錯誤但不阻擋操作",
+  "Inline errors warn without blocking work"
+ ],
+ [
+  "右鍵捷徑快速編輯，省下 3 個步驟",
+  "A shortcut for quick editing saves 3 steps"
+ ],
+ [
+  "預設停在常用分頁，搜尋更順",
+  "Common tab focused by default for faster search"
+ ],
+ [
+  "預防錯誤",
+  "Preventing errors"
+ ],
+ [
+  "分頁提示有內容，避免遺漏",
+  "A dot marks tabs with content so nothing is missed"
  ],
  [
   "融入醫師看診流程的 AI 診斷編碼",
@@ -776,6 +1004,14 @@
   "hospitals using it"
  ],
  [
+  "使用者滿意度（MSAT）",
+  "user satisfaction (MSAT)"
+ ],
+ [
+  "位使用者",
+  "users"
+ ],
+ [
   "背景與角色",
   "Context and role"
  ],
@@ -786,6 +1022,10 @@
  [
   "編碼更快更準，有助於避免申報錯誤與資源浪費。",
   "Faster, more accurate coding helps prevent billing errors and wasted resources."
+ ],
+ [
+  "上線獲得正面回饋後，隨業務功能快速擴充，版面結構與操作流程的問題逐漸浮現，因此在開發新功能的同時迭代使用體驗。",
+  "After a well-received launch, rapid feature growth exposed layout and flow problems, so we improved the experience while building new features."
  ],
  [
   "問題",
@@ -800,12 +1040,48 @@
   "The feature sits inside the hospital system and needs an extra click."
  ],
  [
+  "兩類使用者",
+  "Two user groups"
+ ],
+ [
+  "門診與住院醫師：診斷碼數量多又改版（ICD-9 到 ICD-10），需要快速輸入正確代碼。",
+  "Inpatient and outpatient physicians: with so many codes and the ICD-9 to ICD-10 revision, they need to enter the right one fast."
+ ],
+ [
+  "疾病分類人員：需逐份審閱病歷，快速確認代碼是否合適、是否需要替換。",
+  "Coding specialists: they review every record and need to verify codes and replace unsuitable ones quickly."
+ ],
+ [
+  "看診旅程中的痛點",
+  "Pain points in the consultation journey"
+ ],
+ [
+  "醫師看診使用者旅程",
+  "Physician consultation journey"
+ ],
+ [
   "限制",
   "Constraints"
  ],
  [
-  "有哪些法規、健保審查、舊系統或時程限制？",
-  "What limits did regulation, insurance review, legacy systems or schedule set?"
+  "設計原則",
+  "Design principles"
+ ],
+ [
+  "點擊最少：依 F 型瀏覽動線排版，單一頁面完成閱讀病歷與選碼。",
+  "Minimal clicks: an F-pattern layout lets doctors read the record and pick codes on one page."
+ ],
+ [
+  "病歷好編輯：放大區塊，清楚區分 SOAP 各段落。",
+  "Comfortable record editing: larger blocks with clearly separated SOAP sections."
+ ],
+ [
+  "支援查碼：ICD-9 直接轉 ICD-10，不熟的疾病可用症狀搜尋。",
+  "Help with lookup: direct ICD-9 to ICD-10 conversion, and search by symptom for unfamiliar diseases."
+ ],
+ [
+  "提供足夠判斷資訊：顯示推薦百分比與來源。",
+  "Enough information to decide: show each recommendation’s percentage and source."
  ],
  [
   "過程與取捨",
@@ -814,6 +1090,30 @@
  [
   "我主導 4 場以上易用性測試與 10 場以上使用者訪談，確認需求後，從資訊架構、互動設計一路做到驗收與回饋。",
   "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then carried the work from information architecture and interaction design through acceptance testing and feedback."
+ ],
+ [
+  "易用性測試洞察",
+  "Usability test insights"
+ ],
+ [
+  "ICD 描述長且相似代碼差異小：用不同顏色標示部位、側別等差異。",
+  "Similar codes have long, near-identical descriptions: color the differences, such as side or extent."
+ ],
+ [
+  "推薦的代碼有時需要選上一層：讓使用者可返回上層選取。",
+  "Sometimes the parent code is the right one: let users step up a level."
+ ],
+ [
+  "手術方式需要關鍵字搜尋，不能只依國際標準描述。",
+  "Procedures need keyword search, not only the international standard descriptions."
+ ],
+ [
+  "選碼前就呈現 RW（相對權重）變化。",
+  "Show the change in relative weight (RW) before a code is added."
+ ],
+ [
+  "加入原 DRG 與目前 DRG 的比較，由使用者決定是否修改。",
+  "Compare original and current DRG so users decide whether to change."
  ],
  [
   "解法",
@@ -860,12 +1160,36 @@
   "Inpatient gains and losses with options"
  ],
  [
+  "比對申報金額太花時間",
+  "Comparing claim amounts takes too long"
+ ],
+ [
+  "多組 DRG 損益比較、最佳化標示與 RW 預覽",
+  "DRG gain and loss comparison, optimized option and RW preview"
+ ],
+ [
+  "降低選碼錯誤",
+  "Reducing coding errors"
+ ],
+ [
+  "側別以顏色區分，並可返回上一層代碼",
+  "Side shown in color, with a step back to the parent code"
+ ],
+ [
   "成果",
   "Results"
  ],
  [
   "家醫院使用中",
   "hospitals using it"
+ ],
+ [
+  "使用者滿意度（MSAT）",
+  "user satisfaction (MSAT)"
+ ],
+ [
+  "位使用者",
+  "users"
  ],
  [
   "回顧",
@@ -980,6 +1304,38 @@
   "Voice-based pre-visit intake"
  ],
  [
+  "科別推薦",
+  "Department recommendation"
+ ],
+ [
+  "點選部位與症狀，AI 推薦合適醫師",
+  "Pick a body part and symptoms; AI suggests a doctor"
+ ],
+ [
+  "看診前問診",
+  "Pre-visit questions"
+ ],
+ [
+  "先分流初診與複診。",
+  "Separate first-time and returning patients."
+ ],
+ [
+  "以選項取代開放式問題，找出主要問題。",
+  "Replace open questions with choices to find the main issue."
+ ],
+ [
+  "補充病史加快問診。",
+  "Collect history to speed up the consultation."
+ ],
+ [
+  "最後保留自由描述，幫助醫師判斷。",
+  "End with free text so doctors get the full picture."
+ ],
+ [
+  "乳房外科的看診前問診流程",
+  "Pre-visit flow for breast surgery"
+ ],
+ [
   "成果",
   "Results"
  ],
@@ -1076,8 +1432,12 @@
   "Process and trade-offs"
  ],
  [
-  "考慮過哪些方案？淘汰了什麼、為什麼？可放流程圖或狀態表。",
-  "Which options did you consider? What did you drop, and why? Add a flow or state table."
+  "與舊版比較",
+  "Compared with the old version"
+ ],
+ [
+  "舊版節點圖與新版條件句",
+  "The old node graph and the new if/else sentences"
  ],
  [
   "解法",
@@ -1120,6 +1480,30 @@
   "Variables"
  ],
  [
+  "易用與易讀",
+  "Ease of use and readability"
+ ],
+ [
+  "直接輸入 + - * / 運算",
+  "Type + - * / directly"
+ ],
+ [
+  "以輔助線與輔助文字幫助閱讀",
+  "Guide lines and helper text aid reading"
+ ],
+ [
+  "測試路徑標示走過的區域與停止位置",
+  "Test path shows what ran and where it stopped"
+ ],
+ [
+  "提升效率與防錯",
+  "Efficiency and error prevention"
+ ],
+ [
+  "直接建立變數，刪除前標示影響範圍",
+  "Create variables in place; see the affected area before deleting"
+ ],
+ [
   "成果",
   "Results"
  ],
@@ -1134,6 +1518,30 @@
  [
   "建立一條新規則",
   "to create a new rule"
+ ],
+ [
+  "任務完成率",
+  "completion rate"
+ ],
+ [
+  "操作時間（分:秒）",
+  "operating time (min:sec)"
+ ],
+ [
+  "使用者回饋",
+  "What users said"
+ ],
+ [
+  "「熟悉之後應該很方便。」",
+  "“Once you are familiar with it, it should be quite convenient.”"
+ ],
+ [
+  "「這個版本蠻好用的。」",
+  "“This version is quite easy to use.”"
+ ],
+ [
+  "「一般使用者的體驗更好。」",
+  "“A better experience for general users.”"
  ],
  [
   "回顧",
@@ -1156,8 +1564,16 @@
   "Project type"
  ],
  [
-  "行動應用",
-  "Mobile app"
+  "網頁與行動應用",
+  "Web and mobile app"
+ ],
+ [
+  "我的角色",
+  "My role"
+ ],
+ [
+  "產品設計師",
+  "Product designer"
  ],
  [
   "摘要",
@@ -1168,6 +1584,18 @@
   "A mobile app for managing interactive displays remotely."
  ],
  [
+  "自動化觸發讓更新作業從 30 分鐘縮短為幾分鐘。",
+  "Automated triggers cut update tasks from 30 minutes to a few minutes."
+ ],
+ [
+  "30 分鐘",
+  "30 min"
+ ],
+ [
+  "原本的更新作業時間，現在只需幾分鐘",
+  "per update before; now a few minutes"
+ ],
+ [
   "背景與角色",
   "Context and role"
  ],
@@ -1176,12 +1604,48 @@
   "A mobile app that manages interactive flat panels (IFPs) remotely, controlling content, settings and display functions."
  ],
  [
+  "ViewSonic Manager 是為教育環境設計的雲端管理平台，讓資訊團隊遠端控制與管理互動顯示器。目標使用者為學校資訊管理員、區域資訊主管與教師。",
+  "ViewSonic Manager is a cloud platform for education that lets IT teams control and manage interactive flat panels remotely. Users are school IT administrators, regional IT managers and teachers."
+ ],
+ [
+  "研究：透過訪談與觀察，把痛點轉化為需求與機會；主持共創工作坊促進跨部門對齊。",
+  "Research: turned pain points into needs and opportunities through interviews and observation, and facilitated co-creation workshops to align teams."
+ ],
+ [
+  "設計：行動版、任務清單（Job Playlist）自動化功能與廣播流程。",
+  "Design: the mobile version, the Job Playlist automation and the broadcast flow."
+ ],
+ [
   "問題",
   "Problem"
  ],
  [
-  "使用者卡在哪裡？附上訪談發現或舊畫面。",
-  "Where did users get stuck? Add interview findings or old screens."
+  "缺乏任務導向的流程，效率低。",
+  "No task-oriented workflows, so work is slow."
+ ],
+ [
+  "無法立即向所有教室發送緊急通知。",
+  "No way to send emergency notices to every classroom at once."
+ ],
+ [
+  "資訊人力有限，需要更多自動化來減少人為錯誤。",
+  "Small IT teams need automation to cut manual errors."
+ ],
+ [
+  "過程與取捨",
+  "Process and trade-offs"
+ ],
+ [
+  "分析常用功能的使用流程。",
+  "Analyzed the user flow of each frequently used feature."
+ ],
+ [
+  "擷取 Power BI 數據了解功能使用狀況。",
+  "Pulled Power BI data to see how features were used."
+ ],
+ [
+  "依使用頻率與操作步驟，找出最需要優化的功能。",
+  "Ranked features by usage and number of steps to find what to improve first."
  ],
  [
   "解法",
@@ -1192,12 +1656,48 @@
   "The interface adapts to different phone sizes and follows a task-oriented design to streamline workflows."
  ],
  [
+  "流程效率低",
+  "Inefficient workflows"
+ ],
+ [
+  "簡化廣播步驟、加入預覽、避免流程中斷，並讓設定一目了然。",
+  "Streamlined broadcasting, added a preview, removed interruptions and made settings visible."
+ ],
+ [
+  "廣播功能改版前後",
+  "Broadcast before and after"
+ ],
+ [
+  "缺少情境化設計",
+  "Design ignored the context of use"
+ ],
+ [
+  "手機情境：一個畫面看完所有狀態，掃描找裝置、查看今日排程、一鍵關機。",
+  "On mobile: all statuses on one screen, device scanning, today’s schedule and one-tap power off."
+ ],
+ [
+  "排除問題情境：清楚辨識裝置狀態，直接提供重啟與更新等動作。",
+  "When troubleshooting: clear device status with restart and update actions in place."
+ ],
+ [
+  "手機首頁改版前後",
+  "Mobile home before and after"
+ ],
+ [
+  "改版後的裝置資訊頁",
+  "Redesigned device page"
+ ],
+ [
   "成果",
   "Results"
  ],
  [
-  "數字怎麼量的？使用者回饋了什麼？",
-  "How were the results measured? What did users say?"
+  "30 分鐘",
+  "30 min"
+ ],
+ [
+  "原本的更新作業時間，現在只需幾分鐘",
+  "per update before; now a few minutes"
  ],
  [
   "一個後台管理所有辦公設備",
