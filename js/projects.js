@@ -883,6 +883,13 @@ window.PROJECTS = [
             ],
             "images": [
               {
+                "src": "img/icd_doctor.jpg",
+                "caption": {
+                  "zh": "醫師端推薦代碼畫面",
+                  "en": "Doctor view with recommended codes"
+                }
+              },
+              {
                 "src": "img/icd_button.gif",
                 "caption": {
                   "zh": "提示有 AI 建議的入口按鈕",

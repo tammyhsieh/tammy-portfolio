@@ -1132,6 +1132,10 @@
   "Added a flashing reminder for suggestions with over 90% AI precision."
  ],
  [
+  "醫師端推薦代碼畫面",
+  "Doctor view with recommended codes"
+ ],
+ [
   "提示有 AI 建議的入口按鈕",
   "Entry button that flags AI suggestions"
  ],
