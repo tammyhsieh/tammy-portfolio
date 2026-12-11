@@ -14,8 +14,8 @@ window.PROJECTS = [
     },
     "meta": {
       "Project type": "SaaS platform",
-      "Time": "2022 onward",
-      "Status": "Used by 1 hospital",
+      "Timeline": "2022 onward",
+      "Status": "In use at 1 hospital",
       "My role": "Product designer, 8 major functions"
     },
     "sections": [
@@ -24,14 +24,14 @@ window.PROJECTS = [
         "text": [
           "An AI-driven healthcare platform. I helped take the outpatient system from design into daily use by medical staff.",
           "I own 18 of 54 functions, including platform-wide improvements such as personal preferences and two of the most complex modules, Prescription and Chemotherapy.",
-          "Every decision balances four goals: simpler operation, higher efficiency, patient safety and health insurance review."
+          "Every decision balances four goals: simpler operation, higher efficiency, patient safety and insurance claim review."
         ]
       },
       {
         "title": "Challenge: too many pop-ups",
         "list": [
-          "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction.",
-          "Created “inline error” and “widget inline”, 5 reminder types that show whether attention is needed."
+          "Classified error types (global, single item, reminder, warning, auto-conversion) and gave each its own display and interaction pattern.",
+          "Created five reminder types, including “inline error” and “widget inline”, to show whether attention is needed."
         ]
       },
       {
@@ -42,7 +42,7 @@ window.PROJECTS = [
         ]
       },
       {
-        "title": "Performance",
+        "title": "Results",
         "stats": [
           {
             "number": "30%",
@@ -78,32 +78,32 @@ window.PROJECTS = [
     },
     "meta": {
       "Project type": "SaaS",
-      "Time": "2020 onward",
-      "Status": "Used by 7 hospitals",
+      "Timeline": "2020 onward",
+      "Status": "In use at 7 hospitals",
       "My role": "Product designer"
     },
     "sections": [
       {
         "title": "Overview",
         "text": [
-          "ICD is the standard classification for diagnoses. AI ICD reads SOAP notes and suggests codes physicians can select directly.",
+          "ICD is the standard classification for diagnoses. AI ICD reads SOAP notes and suggests codes that physicians can select directly.",
           "Faster, more accurate coding helps prevent billing errors and wasted resources.",
-          "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then took it from information architecture and interaction design to acceptance and feedback."
+          "I led 4+ usability tests and 10+ user interviews, confirmed requirements, then carried the work from information architecture and interaction design through acceptance testing and feedback."
         ]
       },
       {
         "title": "Getting doctors to use it",
         "list": [
           "The feature sits inside the hospital system and needs an extra click.",
-          "Highlight missing diagnosis codes recommended by AI at the entrance.",
-          "Flash a reminder for suggestions with AI precision above 90%."
+          "Highlighted missing AI-recommended diagnosis codes at the entry point.",
+          "Added a flashing reminder for suggestions with over 90% AI precision."
         ]
       },
       {
         "title": "Getting coders to use it",
         "list": [
-          "Show up front how an added diagnosis affects the claim amount.",
-          "Chart gains and losses in the inpatient system and offer ways to optimize."
+          "Showed up front how an added diagnosis affects the claim amount.",
+          "Charted gains and losses in the inpatient system and offered ways to optimize them."
         ]
       },
       {
@@ -111,7 +111,7 @@ window.PROJECTS = [
         "images": [
           {
             "src": "img/icd_button.gif",
-            "caption": "Entrance button that flags AI suggestions"
+            "caption": "Entry button that flags AI suggestions"
           },
           {
             "src": "img/icd_highlight.jpg",
@@ -142,29 +142,29 @@ window.PROJECTS = [
     },
     "meta": {
       "Project type": "Mobile app",
-      "Time": "2021 onward",
-      "Status": "Used by 1 hospital",
+      "Timeline": "2021 onward",
+      "Status": "In use at 1 hospital",
       "My role": "Product designer"
     },
     "sections": [
       {
         "title": "Overview",
         "text": [
-          "An app that improves the patient journey: which doctor to see, recording symptoms before the visit, and chronic prescription appointments.",
-          "I designed the first version: registration, AI-recommended registration, and voice and form pre-consultation.",
+          "An app that improves the patient journey, from choosing a doctor and recording symptoms before a visit to booking chronic prescription refills.",
+          "I designed the first version: appointment booking, AI-recommended booking, and pre-visit intake by voice or form.",
           "I built a design system to speed up development and keep the product consistent."
         ]
       },
       {
         "title": "Challenge: patients don’t know which department to book",
         "list": [
-          "Found the gap by mapping the existing service.",
-          "Recommend departments and physicians by body part and symptoms.",
-          "Let patients answer by voice before the visit so doctors understand their condition."
+          "Mapped the existing service to find the gap.",
+          "Recommended departments and physicians based on body part and symptoms.",
+          "Let patients answer by voice before the visit, so doctors understand their condition."
         ]
       },
       {
-        "title": "Performance",
+        "title": "Results",
         "stats": [
           {
             "number": "13,000",
@@ -177,11 +177,11 @@ window.PROJECTS = [
         "images": [
           {
             "src": "img/crm_app1.jpg",
-            "caption": "Registration flow"
+            "caption": "Appointment booking flow"
           },
           {
             "src": "img/crm_app2.jpg",
-            "caption": "Pre-visit consultation by voice"
+            "caption": "Voice-based pre-visit intake"
           }
         ]
       }
@@ -200,7 +200,7 @@ window.PROJECTS = [
     },
     "meta": {
       "Project type": "SaaS",
-      "Time": "2022 onward",
+      "Timeline": "2022 onward",
       "Status": "Internal use",
       "My role": "Product designer"
     },
@@ -208,21 +208,21 @@ window.PROJECTS = [
       {
         "title": "Overview",
         "text": [
-          "Health insurance review and patient safety need hundreds of rules. I designed a tool that lets people without coding skills create them quickly.",
-          "The first no-code method here, built for readability, ease of use and easy management."
+          "Insurance review and patient safety depend on hundreds of rules. I designed a tool that lets people without coding skills create them quickly.",
+          "The first no-code method in-house, built to be readable, easy to use and easy to manage."
         ]
       },
       {
         "title": "Challenge: cover every condition and result",
         "list": [
-          "Condition components: if, else if, else.",
+          "Condition components: if, else if and else.",
           "Compound conditions built from single conditions with and / or.",
           "Math functions, including rounding.",
-          "Variables to create or edit identical conditions quickly."
+          "Variables for quickly creating or editing identical conditions."
         ]
       },
       {
-        "title": "Performance",
+        "title": "Results",
         "stats": [
           {
             "number": "16,000+",
